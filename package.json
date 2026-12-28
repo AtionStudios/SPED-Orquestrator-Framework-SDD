@@ -1,0 +1,53 @@
+{
+  "name": "@ationstudios/sped",
+  "version": "26.52.1",
+  "description": "Lean, token-efficient, human-in-the-loop Spec-Driven Development (SDD) framework and CLI for AI coding agents.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sped": "./bin/sped.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "core/",
+    "skills/",
+    "templates/",
+    "originals/",
+    "catalog/catalog.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "eval": "node ./evals/run.mjs",
+    "check:repo": "node ./bin/sped.mjs check --repo",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "spec-driven-development",
+    "sdd",
+    "human-in-the-loop",
+    "claude-code",
+    "cursor",
+    "antigravity",
+    "sped"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AtionStudios/SPED-Orquestrator-Framework-SDD.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AtionStudios/SPED-Orquestrator-Framework-SDD/issues"
+  },
+  "homepage": "https://github.com/AtionStudios/SPED-Orquestrator-Framework-SDD#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
+

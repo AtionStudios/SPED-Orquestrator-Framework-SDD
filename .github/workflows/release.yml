@@ -1,0 +1,104 @@
+name: Release (Production & Beta)
+
+on:
+  push:
+    tags:
+      - 'v[0-9]*.[0-9]*.[0-9]*'
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  github-release:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.meta.outputs.version }}
+      dist_tag: ${{ steps.meta.outputs.dist_tag }}
+      is_prerelease: ${{ steps.meta.outputs.is_prerelease }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Parse version & channel (AA.WW.V / beta)
+        id: meta
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          if [[ ! "${VERSION}" =~ ^[0-9]{2}\.[1-9][0-9]?\.[0-9]+(-[a-zA-Z0-9.-]+)?$ ]]; then
+            echo "Invalid version tag '${GITHUB_REF_NAME}'. Expected vAA.WW.V or vAA.WW.V-beta.N (no leading zero on week)."
+            exit 1
+          fi
+          if [[ "${VERSION}" == *"-"* ]]; then
+            echo "is_prerelease=true" >> "$GITHUB_OUTPUT"
+            echo "dist_tag=beta" >> "$GITHUB_OUTPUT"
+          else
+            echo "is_prerelease=false" >> "$GITHUB_OUTPUT"
+            echo "dist_tag=latest" >> "$GITHUB_OUTPUT"
+          fi
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+
+      - name: Verify package.json version matches tag
+        run: |
+          PKG_VER=$(node -p "require('./package.json').version")
+          if [[ "${PKG_VER}" != "${{ steps.meta.outputs.version }}" ]]; then
+            echo "Mismatch: package.json has '${PKG_VER}', tag has '${{ steps.meta.outputs.version }}'."
+            exit 1
+          fi
+
+      - name: Run test suite and repo validation gates
+        run: |
+          npm test
+          npm run check:repo
+
+      - name: Build portable release archives and checksums
+        run: |
+          VERSION="${{ steps.meta.outputs.version }}"
+          STAGE="sped-portable-${VERSION}"
+          mkdir -p "release-artifacts/${STAGE}"
+          cp -R bin src core skills templates originals catalog docs assets package.json LICENSE README.md CONTRIBUTING.md SECURITY.md "release-artifacts/${STAGE}/"
+          (cd release-artifacts && tar -czf "sped-portable-${VERSION}.tar.gz" "${STAGE}")
+          (cd release-artifacts && zip -rq "sped-portable-${VERSION}.zip" "${STAGE}")
+          (cd release-artifacts && sha256sum "sped-portable-${VERSION}.tar.gz" "sped-portable-${VERSION}.zip" > SHA256SUMS.txt)
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION="${{ steps.meta.outputs.version }}"
+          EXTRA_FLAGS=""
+          if [[ "${{ steps.meta.outputs.is_prerelease }}" == "true" ]]; then
+            EXTRA_FLAGS="--prerelease"
+          fi
+          gh release create "${GITHUB_REF_NAME}" \
+            "release-artifacts/sped-portable-${VERSION}.tar.gz" \
+            "release-artifacts/sped-portable-${VERSION}.zip" \
+            "release-artifacts/SHA256SUMS.txt" \
+            --title "SPED ${GITHUB_REF_NAME}" \
+            --generate-notes \
+            ${EXTRA_FLAGS}
+
+  npm-publish:
+    needs: github-release
+    if: ${{ vars.ENABLE_NPM_PUBLISH == 'true' }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js for npm registry
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Publish @ationstudios/sped to npm (${{ needs.github-release.outputs.dist_tag }})
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public --tag "${{ needs.github-release.outputs.dist_tag }}"

@@ -1,0 +1,1655 @@
+{
+ "schemaVersion": 1,
+ "sources": {
+  "Unity-Technologies/skills": {
+   "repo": "Unity-Technologies/skills",
+   "commit": "e1193de643289528359b5a59369f51e9ec9e2db5",
+   "vendor": "Unity Technologies",
+   "license": {
+    "url": "https://unity3d.com/legal/licenses/unity_companion_license",
+    "id": "Unity Companion License",
+    "note": "Only for projects that depend on Unity"
+   },
+   "licenseFile": {
+    "path": "LICENSE.md",
+    "sha256": "3aa49b3ed3521563a08c0d9d9327ef8bcee75efe92137c572a4f2216f8f641df"
+   },
+   "onlyFor": "unity"
+  },
+  "anthropics/skills": {
+   "repo": "anthropics/skills",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+   "vendor": "Anthropic",
+   "license": {
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/LICENSE.txt",
+    "id": "Apache-2.0"
+   },
+   "licenseFile": null
+  },
+  "microsoft/playwright-cli": {
+   "repo": "microsoft/playwright-cli",
+   "commit": "e21cc1fbaaff0f57dedc4e1a07f174978f729403",
+   "vendor": "Microsoft",
+   "license": {
+    "url": "https://github.com/microsoft/playwright-cli/blob/e21cc1fbaaff0f57dedc4e1a07f174978f729403/LICENSE",
+    "id": "Apache-2.0"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda"
+   }
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "commit": "7d222da663ed652844e1911c3491710b220e8576",
+   "vendor": "Google Chrome",
+   "license": {
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/7d222da663ed652844e1911c3491710b220e8576/LICENSE",
+    "id": "BSD-3-Clause"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "3db25b4895d2b28abf2f32d2bdc20575ba122c8908a2c5aba786a94ffc6e7ab5"
+   }
+  },
+  "GoogleChrome/modern-web-guidance": {
+   "repo": "GoogleChrome/modern-web-guidance",
+   "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+   "vendor": "Google Chrome",
+   "license": {
+    "url": "https://github.com/GoogleChrome/modern-web-guidance/blob/f86bda736bdb4cf7391e097b74adb0c2c8b700d0/LICENSE",
+    "id": "Apache-2.0"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   }
+  },
+  "dotnet/skills": {
+   "repo": "dotnet/skills",
+   "commit": "33c0c744b09ba5c8c0f73b0ec12cbedbc8806412",
+   "vendor": "Microsoft",
+   "license": {
+    "url": "https://github.com/dotnet/skills/blob/33c0c744b09ba5c8c0f73b0ec12cbedbc8806412/LICENSE",
+    "id": "MIT"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310"
+   }
+  },
+  "supabase/agent-skills": {
+   "repo": "supabase/agent-skills",
+   "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+   "vendor": "Supabase",
+   "license": {
+    "url": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/LICENSE",
+    "id": "MIT"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "b65e575eb4f04a13c187d64e958321298e2ab84d67aa8428819f362056ba292c"
+   }
+  },
+  "firebase/agent-skills": {
+   "repo": "firebase/agent-skills",
+   "commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+   "vendor": "Google Firebase",
+   "license": {
+    "url": "https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/LICENSE",
+    "id": "Apache-2.0"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   }
+  },
+  "android/skills": {
+   "repo": "android/skills",
+   "commit": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0",
+   "vendor": "Google Android",
+   "license": {
+    "url": "https://github.com/android/skills/blob/c3391a1fd07434c7d4e4b34838cbca26e5f569d0/LICENSE.txt",
+    "id": "Apache-2.0"
+   },
+   "licenseFile": {
+    "path": "LICENSE.txt",
+    "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+   }
+  },
+  "google/skills": {
+   "repo": "google/skills",
+   "commit": "d2539b36e10eaa0bdf82cd317e7c2474e36b86a1",
+   "vendor": "Google",
+   "license": {
+    "url": "https://github.com/google/skills/blob/d2539b36e10eaa0bdf82cd317e7c2474e36b86a1/LICENSE",
+    "id": "Apache-2.0"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   }
+  },
+  "hashicorp/agent-skills": {
+   "repo": "hashicorp/agent-skills",
+   "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+   "vendor": "HashiCorp",
+   "license": {
+    "url": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/LICENSE",
+    "id": "MPL-2.0"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+   }
+  },
+  "stripe/ai": {
+   "repo": "stripe/ai",
+   "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
+   "vendor": "Stripe",
+   "license": {
+    "url": "https://github.com/stripe/ai/blob/335fe82ee80360ef58431ed621446dcc5ecad105/LICENSE",
+    "id": "MIT"
+   },
+   "licenseFile": {
+    "path": "LICENSE",
+    "sha256": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b"
+   }
+  }
+ },
+ "skills": [
+  {
+   "id": "unity-cli",
+   "description": "Controls Unity Editors and projects from the command line, including a running Editor. Make sure to use this skill when the user asks to install or manage Editors, licenses, or projects, set up version control, build, test, edit scenes, run C#, look up the scripting API or manual for the project's Unity version, or run any unity command.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "suggested": true,
+   "source": "Unity-Technologies/skills",
+   "path": "skills/unity-cli",
+   "files": {
+    "SECURITY.md": "add93917beee72ab80b080a0dee5140c6604fd7d7983be307a881a2ac1ff7185",
+    "SKILL.md": "be93d2d954eaa276b094cae28833aca6525fc5930cdf39342a1f525d8e50166b",
+    "references/CHANGELOG.md": "7d4c9c7048516fafe3bba439619445a8bf33b65a81f81e789727bd5394a8c3c5",
+    "references/auth-license-cloud.md": "a567f9a7925be51b45da6d53c5a2404ce316b9fc7f999684a78eceabd0b81a7b",
+    "references/build-automation-config-as-code.md": "572cafd9a58d54a97900ca4cd77a18edf74d5cae97233d95f0897ec1d017bbaf",
+    "references/build-run-test.md": "b4ff9c578f0fa913841a47a086c972bdf34a3216c946aaf200b2b50c09b8323e",
+    "references/cloud-automation.md": "05698f77a4d0cb387cfe1e3b7ee270b818f41c4443baca1bf02c706326b5b218",
+    "references/collaboration.md": "38f3dc63c4b64b08837181b03f3d77c595eb30053a56b7a03deae2fcfd551dda",
+    "references/common-workflows.md": "b7ec478c7273d8a584bb0ba5bc5a81c6d39ed3d2d4b07e826df1c4d8bf383c7f",
+    "references/config-hub.md": "746529e99d63497ec588faed71dd482a4f36964729031d57b88fedf45f3faf16",
+    "references/diagnostics-maintenance.md": "0128e36275a1bce1413f0c04dcd8907827b9008e9cac079055d52b92cb9bf80a",
+    "references/docs-workflow.md": "8d7edca4fd487758d49e59f2b643acbe8496af65bc56095fc05936fa09812e0f",
+    "references/editors-install.md": "3d8364302f390bb0b0e93f36a903fcb66447d0361f8fff826a807077cd215b15",
+    "references/exit-codes.md": "18f0173c690ac20f2b2f04a634855469def55975e74a65c1f6950e0c62b0a74f",
+    "references/global-flags-env.md": "15de6f1cdfcaa49925a1356be2d24e028eacc231b9b15b8b1f84c3d4020611fb",
+    "references/integration-advanced.md": "11cd22693608faa372baf3dbc75726b082b44270dd766689cbe984c738dc236a",
+    "references/notes.md": "c024a95a1a37e1d22c88bd88a3d109f68dd7bf3977721ec440e6e938320e2be9",
+    "references/playmode-verification-loop.md": "9b35291bfbf4e879b5242ed2761fbcd56cbfb38f012fbcab8aa75ad02e5eaa00",
+    "references/projects-templates.md": "1dab162395f9d59670a37fee640ea7ae406a96ed37c660488ce31b07b5253167",
+    "references/version-control.md": "b4170fcb0a361aa3220c04a1f1897a9bd45a3812d83d893e20081373c22a1313",
+    "references/worktrees.md": "3d7922c387e1e5efb0e21ee9415e2b86cec531345ccd7140dbbdbfd70d514e89"
+   },
+   "companions": [
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "unity-pipeline",
+   "description": "Drives a running Unity Editor or dev Player to compile, run tests, run C#, method-reload code, enter Play Mode and capture screenshots. Use when asked to drive, test, debug or inspect a live Editor or Player.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "suggested": true,
+   "source": "Unity-Technologies/skills",
+   "path": "skills/unity-pipeline",
+   "files": {
+    "SECURITY.md": "04f72687a927b99f0e3a56402254f6b0d1a3a1b5f917a63b4515cd66909c81a8",
+    "SKILL.md": "6ca1f65c776963c344ef4f67a9d8d2b3167b4867eae6988eb8e44fd7b62a185a"
+   }
+  },
+  {
+   "id": "create-ui",
+   "description": "Creates, edits, and explains Unity game and editor UI in UI Toolkit, uGUI, or IMGUI, matching the framework the project already uses. Use when the user wants a menu, HUD, or editor window built, changed, styled, or explained.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "suggested": true,
+   "source": "Unity-Technologies/skills",
+   "path": "skills/create-ui",
+   "files": {
+    "SECURITY.md": "7334048fd1d281d75dd826e5d0b79ac6269984c044954c427079a4c73fe9692b",
+    "SKILL.md": "5d75e4851e673a452f599b82a691ba228249d87a8423f027711883001d78d2d0",
+    "references/imgui-skill.md": "50c20b39ccbda15182ba81c49594aa81820c76c3a3781d985d65f297dcc9e328",
+    "references/ugui-scrollview-setup.md": "a8019f908de763980a8957f7dd114c4f97bada391bf48298ef08573988147ef9",
+    "references/ugui-skill.md": "c4835fdfb5fd97402fb478777cac32f688a1ae165f6641e1ac1663e25ac4932e",
+    "references/ui-visual-design.md": "90b957c9f299a73d3ee68d92a3eaa1324c71ef551bde00e384e572f8cdb3de3f",
+    "references/uitk-painter2d.md": "a1deead3331964553160f50395fd0b994a51f233a2cc2e9d6bd802aecee86505",
+    "references/uitk-pointermanipulator-guide.md": "303bf4a57a55f739d7f63076eed82906522d2c779c339b990de43da6a22f7d99",
+    "references/uitk-skill.md": "0605794a7f9cec1e92ba2b36cea90b35b45ac52af14401b77563133a40a0d303",
+    "references/uitk-svg-icons.md": "2b2caa2c89b76763371463377455618fc4f4f806aa48a0c44e573949d5cfbee7",
+    "references/uitk-testing.md": "72e2b498aff275553ba114979addbe12369f9a9f9613955a0925aa3a28734c03",
+    "references/unity-cli-commands.md": "5617a464fbeeabf2de9395a9b36c62fea6cdad6c7af4600b6c3173620dd771d6"
+   },
+   "companions": [
+    "unity-cli"
+   ]
+  },
+  {
+   "id": "unity-package-management",
+   "description": "Adds, removes, upgrades, and finds Unity (UPM) packages from outside the Editor. Use for package installs, checking package IDs and versions, or choosing which packages a game needs.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/unity-package-management",
+   "files": {
+    "SKILL.md": "8c1a1bcd5a9270c626637f3251ca7c1fc273c02b790a093a39c95f4e9166c956",
+    "references/select-packages.md": "152dda502a38c421b1ec38337179b9c1c59795f31c65d27cf80708183858e233"
+   },
+   "companions": [
+    "unity-cli"
+   ]
+  },
+  {
+   "id": "project-auditor-fixes",
+   "description": "Runs a Project Auditor scan on a Unity project and fixes the reported issues in small, reviewable batches. Use when asked to audit a Unity project and fix the code, asset or settings issues Project Auditor finds.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/project-auditor-fixes",
+   "reviewed": {
+    "date": "2026-12-27",
+    "by": "Claude (AI), full read"
+   },
+   "files": {
+    "SECURITY.md": "9ab3a7944a2dc2df280cc61c671710dc4adf2d05b6a818578870a3e98be01ed5",
+    "SKILL.md": "7fd7e8cd8983a6fb355735f55dad198f288321953b52ec73240bedaab0af1628"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "analyze-profiler-captures",
+   "description": "Investigates why a Unity game or Editor is slow from Profiler captures: finds hitching frames and traces the CPU or GPU hot path to the code. Use for hitches, frame drops or GC spikes, or to read a capture. Not for web build size, loading or speed.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/analyze-profiler-captures",
+   "files": {
+    "SECURITY.md": "9618e25ecb50a58e1540ac1bb34fd633f61852c97b72792b06a3268bdbd20d03",
+    "SKILL.md": "13c128bdd2b21253d6dfbb924678b046232edf451c4317357dca2b5f0c4d1e63",
+    "references/pipeline-backend.md": "59d14ebc2e3100c3b552b723b39a72a4a3bace9d7ad931d20310ed749170ca57"
+   },
+   "companions": [
+    "unity-cli"
+   ]
+  },
+  {
+   "id": "generate-editor-search-query",
+   "description": "Generates Unity Search queries and opens the Search window to find assets or scene objects. Use when the user asks to find, filter, or list assets, GameObjects, components, or references in the Editor, not on disk.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/generate-editor-search-query",
+   "files": {
+    "SECURITY.md": "971b8f1d6cad992164073608cd77b84b1aac53e1523606928decc96ad127a6b5",
+    "SKILL.md": "c0e85d25d56d32783457be89ef9b8acf64b249babcb44196389825f909df21ce",
+    "references/open-search-window.md": "90ca6ec2c21b0ca8199d7b0cc5e535c5547d98936e3a152fd1a55c4fb313ced0",
+    "references/query-patterns.md": "c3445d7c86e0d395d5e586731332e471563def20d7efcfaf7205523dd9168c2f"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "create-2d-physics",
+   "description": "Creates and fixes Unity 2D physics in both systems, 2D Physics Core and the legacy Rigidbody 2D system. Use when the user asks about any 2D physics task, even if neither system is named. Not for 3D physics.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/create-2d-physics",
+   "files": {
+    "SECURITY.md": "02668d8050990a22274d77033de0bbd7501a522a5ec87af37724c45dda4e7f00",
+    "SKILL.md": "0c7effd0f831aa895079268b788fdcc82dc7f3bc959883a911d576b03fbce070",
+    "references/2d-physics-core.md": "d875b1cbafd1934b8bbbbecf79031c71c9f4c95fd74deeded489d81d5877946b",
+    "references/legacy-2d-physics.md": "2ada9234b28b4d46929272afc524395bb545a4bda9b38a2c68b52cdcc206627b"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "fix-3d-physics-collisions",
+   "description": "Diagnoses and fixes 3D PhysX collision, trigger, and raycast problems. Use when asked to fix OnCollisionEnter or OnTriggerEnter not firing, objects passing through each other, raycasts that miss, or a misbehaving MeshCollider.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/fix-3d-physics-collisions",
+   "files": {
+    "SECURITY.md": "2736f5a101145fc838596f25663549d35d7ba7bf219804d88e9ce4bd07680c83",
+    "SKILL.md": "f7669b3a4e1c2a997d35e14b1c5b78031dfcd5d50363e4a0365c64d5940880c7",
+    "references/collision-checklist.md": "9095b8c910e23d5f94af48fd443e8c07ac5af173cad7861201c48d2feb0c69e8",
+    "references/collision-debugger.md": "7b58380388be5f5828f322476953ebe877127ee105ebea3c6b8238566ed5d8b9",
+    "references/other-symptoms.md": "308a5497470b58bb23ad9e6de7ae4a017a3330ff5b37f3fe44882c9c5b4eac80",
+    "references/raycast-checklist.md": "ce5f252ee2abaae0a02704265624e3a69724dbe8e1279057e92b51f832c2d51e",
+    "references/trigger-checklist.md": "db304b71febf5b779c1365421345dcadbb6f1df6ba0a58b2e379a9ab5de4009a",
+    "scripts/CollisionDebugger.cs": "b381fda6b054e83748b797ffccb45bf4d86df11a14742a0dcd2ffdd5a8b96478"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline",
+    "create-2d-physics"
+   ]
+  },
+  {
+   "id": "initialize-ai-navigation",
+   "description": "Sets up and configures Unity AI Navigation, including NavMesh surfaces, agents, obstacles, and links. Use when the user asks about navigation meshes, pathfinding, patrol routes, or obstacle avoidance.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/initialize-ai-navigation",
+   "files": {
+    "SECURITY.md": "4e7fe092c9065e59dc17ce6b750f644c4506ea21a701b998cd8f6c9150dd22b0",
+    "SKILL.md": "60ef7d647a1e6db39b8f6e1e505d18686dddf4e300ff7bb6088c6d8906989e7c",
+    "references/navigation-system.md": "7fa30c36bc4a0556a4909b2f4569920fbaa63c8b0ab2e21b05e929d99a2da7f2"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "edit-terrain",
+   "description": "Edits Unity terrain: sculpts heights, paints layers, places trees and grass, cuts holes and changes settings. Make sure to use this skill when the user shapes, paints or populates a Terrain. Not for terrain shaders or performance.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/edit-terrain",
+   "files": {
+    "SECURITY.md": "dc28a1ae4124e102c97f8c49391f2014d498a6bf41099cd132dfb06c609a45ca",
+    "SKILL.md": "7323f3d35ea5a39870ba478938c0a434ad87ebe212d1f251ba3971ec8be95912",
+    "references/path-check.md": "28a5a715027519eb44502980797c4c47c3e476fd6900b372922af850cf1e3a0a",
+    "references/region-edits.md": "38b5d3f20bfafa665c01347edebbc64a68ecb6e40b9b375f28f0fe32ad106dd0"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "create-tile-palette-or-rule-tiles",
+   "description": "Creates a 2D tile palette from sprites or textures, or makes tiles change based on their neighbours. Use when the user wants a tile palette or tiles that connect to their neighbours as they paint, even when they don't name them.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/create-tile-palette-or-rule-tiles",
+   "files": {
+    "SECURITY.md": "3f03f721d5cccf448c7808069a7818e274df31994c3e312361e73e73d4e55e07",
+    "SKILL.md": "a583f3d24df856349a497102be10a2cc5398dca176d327480bac899e6edea011",
+    "references/hexagonalruletile.md": "aa23bcca18955085d3a605f31f163a38ce7f9833887094fd6e8a5acea98b8827",
+    "references/palette-create.md": "e345004ddd03b03acc42602c3f0465952f7087f3684a665c3e9887dfd76ce25b",
+    "references/ruletile-createempty.md": "fc0a655df13b7d23425ff408afc662f9f77a34ae12f36e55fe65041e08192a35",
+    "references/ruletile-createfromsegment.md": "3281ac6a768fa19d7cc6e9223e6e8aa2ebeb23a6db75cf0d52445edee9f44a25",
+    "references/ruletile.md": "40edc4f23b9a089e959874499fdf09a0af4c1b5e6a07b11d2b270974a3bc3871",
+    "scripts/CreatePaletteTemplate.cs": "e6e9d610ae0d01bb04679573d9572141bb5b30b06e040034edd2764888a9efdc",
+    "scripts/ManualWorkflowExample.cs": "df0e0a0aad25ce9da1acff22f612dea97df5c404ece238de3a4feb0e354b7426",
+    "scripts/RuleTileGenerator.cs": "f6ec203822e605d1e92ded2cd24fa4ba068b6a5540c6f621909f061236e54a04",
+    "scripts/TilemapRuleTileCreateFromSegment.cs": "46cc6f478379204455e68eac335025cc27220975b18d629768c203ed37638903"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "configure-2d-pixel-perfect",
+   "description": "Sets up, diagnoses, and fixes pixel perfect 2D rendering with PixelPerfectCamera in URP or Built-in. Use when a retro-style or pixel art 2D game looks blurry, jittery, or misaligned. Not for HD 2D or high-resolution art.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/configure-2d-pixel-perfect",
+   "files": {
+    "SECURITY.md": "35e3ae82aaceceba812421a23b713f34fef342fd4b54d8af249fcbd59fa9bc00",
+    "SKILL.md": "50a74b42047e43626e49632cc1160cae60b7de927c33e3b1cf1862b45abd9950",
+    "references/api-reference.md": "e14bc117f648741fa308770932685beacaf177123e2be971c3b4647d106978c6",
+    "references/camera-setup-builtin.cs": "fba5a16bce31a9753799493fe4ca5a3ba2fb3308ade6381c07692a4f09e9cab8",
+    "references/camera-setup-urp.cs": "ece0edc4314308f1e5fe295aa8aac2eff1db91e3a5a54fa7ac3c9ab0f0221d0c",
+    "references/pipeline-detection.cs": "5b7c1ccbbbbd046294be3a7dad67a252522fe2ad3c8bc8ebfdecfaa411957458",
+    "references/sprite-settings.cs": "6e154662f004b39bcf88bf1991b276305a8c55d50ab0883cf8b4ca1e4fb0d594"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "sprite-editor",
+   "description": "Edits sprite rectangles, names, borders, pivots, outlines, and slicing in a texture's import data by generating C# Editor scripts. Use when asked to slice a sprite sheet or change sprite pivots, borders, or outlines by script.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/sprite-editor",
+   "files": {
+    "SECURITY.md": "96cac5254169a7f1f906d7dac40246c10c42e2a34c9ac71c77242e13831c56a6",
+    "SKILL.md": "8e935fec14769da3d5ef6d889b542593839ec1fd1da621289a1edb9c2a6e0e3a",
+    "references/api_reference.md": "77a830b3d6c1ec1930e698c8609263ddea76b5f62e4406dc5928d0dbfb270ad4",
+    "references/background.md": "38de5d42bcb2af42a4fd6852a1e065c95d6c94496f385e51804c37024fedbaec",
+    "references/templates.md": "adbacb07763c36af232a069fc6a475c855824f55f7814482b5d667cee2f282c6",
+    "scripts/AutomaticSliceTexture.cs": "d6d9339b2c8360761390e822dfbf859ea9f9df113bf1c060a12613e90fd54583",
+    "scripts/GenerateNewSpriteRects.cs": "2f575abd7aace6ebd2b6507b17f5553006c6966f7d1ed86d15c1e05bb4495e64",
+    "scripts/GetTextureSourceImageSize.cs": "ae43201540dc294a03bc5689e701ea8a2dccc4392556fd749762b0248e31ad95",
+    "scripts/GetTextureToSlice.cs": "bf738f184df9409406bcbea9ae4a155e7a0150456e1b165d5c9eba7af4a5f4f8",
+    "scripts/GridSliceTexture.cs": "51adb2ca240a4adc0b8b211a87581c86241c04cfe90d7d18eeaefc0f33609733",
+    "scripts/IsometricSliceTexture.cs": "4c129b2d2fcd17fdfbe760a8f0e2dd501fa0ab6642bd9ff1ae17a3d29e59824b",
+    "scripts/README.md": "18add5e698b039f864a1290f35718978e1b98bf89107447401c80dec3e2f6f29",
+    "scripts/SetPivotExample.cs": "04d9d686492619362aac464ecca81b41e00d448046d449d7baa1dcefa56e4ca6",
+    "scripts/SpriteToPng.cs": "c6b6e3d31aeabc8140f9192f71bb7d310e40793da70fea07dffaa324454b7d37"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "manage-sprite-atlas",
+   "description": "Manages SpriteAtlas assets through a prebuild pipeline, covering master and variant atlases, packing settings, and platform overrides. Use when asked to create or optimize sprite atlases.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/manage-sprite-atlas",
+   "files": {
+    "SECURITY.md": "2ef83331591bbf6a84af0c3b801686030ea34257b9c9cb83995e1b4d695979b5",
+    "SKILL.md": "ecfab1fb2b76c83d7c1d687084e2acd39d9e665a6e99731f64c9d601eb019263",
+    "references/addressables-delivery.md": "986bdef653bc04bfc4fd85fe05585023fef1cde696f1ef4214bb4f5e05e8a40c",
+    "references/api.md": "655fccde4a701bba00723f075d84546e114999d0887781e54373c84d3fb19b76",
+    "references/best-practices.md": "d28e9f771688673be9a0b07d8e1f6f596b16b9bf1e7be8f441cd908fe7e7ad6d",
+    "references/categorization-patterns.md": "66ac5af5f425c95aad540c9f4a190014a05f8cfb56d4a28b5b4f02958f343f81",
+    "references/common-errors.md": "c18912e51dcbb70359479dab3bbcdd2132526f56e79eddc2f0a95720a17ce548",
+    "references/custom-packing.md": "928f2ce2050d0c0974686255ea8c8ebb40885fa1cc977ab97b853e28fc920b23",
+    "references/docs-map.md": "e0709829e5f9cbd165e206124f99849a247be4ea373bb0b0059afe7329f59061",
+    "references/manual-authoring.md": "6cd22afeb2cb8e7e5dbe4f5e6f9ce07f5a11a80b6876cb7e620c11161b4991e9",
+    "references/workflow.md": "d2774f173a57ed54fa80c32fa53b333d7c156c7ecd24fe4b09de08d265f5ecda",
+    "scripts/authoringvsruntime.cs": "28178e3f284ffb48d0be79b4c7fc02cc4c94dab8de0fe0f46353c82c6ddb1bf1",
+    "scripts/buildaddressablespostprocess.cs": "238fc19975e30043fb8c10d15f4b4e69b87f6ac229dca8e45b93e455c3a6f5b1",
+    "scripts/cacheloadedatlases.cs": "d52bebc945e829fb0f33c6f0eae94e6f6c0a286159d4ab3fa9cfeda40b69edc5",
+    "scripts/cleanupbatchoperations.cs": "cc7dec78a2a0f50d7101366a511ce19dda19ecb7c723646390b3e87cfd1483d6",
+    "scripts/createandconfiguremasteratlas.cs": "a5521d75fee0c4461388ca565b8565520b9c4c3af3f5b2c8c36b02de43aa8b82",
+    "scripts/custompackersetup.cs": "70b2b81cfafd37a8f198cbfb9d561d1d271ff25ca8407cb867eaffc28050ff53",
+    "scripts/deprecatedmethods.cs": "542c744d96e88d49fcd27392e8c9341ed871080604d49ab915dad10839709363",
+    "scripts/dontmodifywithoutsaving.cs": "acd59553f26a2df8c37eb9fb40321ac6b3bfd8fb33eeb1d2d481c112dbd3aeb2",
+    "scripts/dontpackinruntimebuilds.cs": "cb82fa37c4e80ee90cef20e0f32b56bd59acf5bbcd6bfad802ddcabfd4bd3d6d",
+    "scripts/dontscriptspriteatlasineditor.cs": "1fcc804b2e119350402f2f101bff5f9dab4d5830ef6d48f921e119eadee55576",
+    "scripts/editorconfiguration.cs": "6ea6914ed31f185d903c11696e6beaf486960c82d4e73a0bb87666e6325e0d4b",
+    "scripts/enablespritepacking.cs": "3d8b3d648110a5a17405fe8df597ae8bcc77baffff1a66ea9334d315852202e1",
+    "scripts/gridspritepacker.cs": "e57c4d99da4df9d7b27edc12ab36cc11e76e5213ce67d77b28dfcc2e73ee8a7e",
+    "scripts/handlelatebinding.cs": "9b2aadc27708e53588086987a333f196eb9596a3d4688e43df236ff2ddf710f6",
+    "scripts/handlenullcases.cs": "8ec57be81d4beebfee7d980e4b698009b8cfe4c613dc32e76b9cda4f4adbe7a0",
+    "scripts/migratev1tov2.cs": "3daa60acc1929796d5369bb3132cc2a5151693fc6298d1cdf6e9a61900663a66",
+    "scripts/multipagepacker.cs": "0abb2d4751bce464b7f1b063563f2ec890ccde578df72322ed77929a7c77220e",
+    "scripts/optimizetexturesettings.cs": "c232e2ebb21958b4a6e4b27f30c6a4fb5b0a030966a619f9ddba205ce25c0f7c",
+    "scripts/packerdebugging.cs": "9d953b7a2e16c6f881a08c86b43a8d65794e10cea54251078e10e80a176b5a9d",
+    "scripts/packtransform.cs": "a541bbb988867994da609431829da264bd05626fc5e25f5c10fe352a8ccbb398",
+    "scripts/platformnames.cs": "0697d1f171561ea6308f66dfe0b01f272cadd3a3b44aa23149deadd6db85dadf",
+    "scripts/queryspritesefficiently.cs": "faa0b3cb5c65b84c6842cb5ee75e04ee064d47ff57180514b22f95eaa56142d3",
+    "scripts/registercallbacks.cs": "ee784af93539437ab9f445a2e61242922161d1401094bbff27d686cc9f6bfa31",
+    "scripts/runtimeatlasloader.cs": "98955163f4d440ffe47f12c530f83560ec519341d267efd741c5fa645a8e1fa1",
+    "scripts/runtimespriteaccess.cs": "f8075b13fdf8d9b4474f7f307adce2ba91ecb9ff14161d7e87d4b6e92f782216",
+    "scripts/savespriteatlasasset.cs": "e40b9688d7e1dfca5ac1205af66c7664eb654d7f461754e8dce240ab93fd8bf1",
+    "scripts/scriptablepacker.cs": "d3c44544938f49d1f0e4d44b2da74867d50ab50125b09253f380315239113f77",
+    "scripts/setincludeinbuild.cs": "1fbce249345f2ec9a718204f47203485cc24c553519e3ea71e0eb409ab4cb4d1",
+    "scripts/sizeoptimizedpacker.cs": "ce09001c8ff1f596322fe609a54142fff67cda600f861ecaf0d36555659ca99e",
+    "scripts/spriteatlaslatebinding.cs": "643854f2c289488ba6dfad395e220858460dc113b65130503bbab3df9f1e1245",
+    "scripts/spriteatlasprebuildgenerator.cs": "c590f3d8ff89da10030233a4c769ccea049f9bcf271337decd600de4c69edeeb",
+    "scripts/spritedata.cs": "13166add5dd24065a3690ee0f23c9cfaf06f61321cebb44777053edaefe4175e",
+    "scripts/spritepack.cs": "6a39deca737a3960b75c72dcaa4386802ed44657891b15faaa7e09224a0ffc60",
+    "scripts/texturedata.cs": "fb23f9804d46c63301366a0f92a14a3bdcb06b8631ce20b39186c141331d4a08",
+    "scripts/updatebuildscripts.cs": "dda02af27384dd743812db6ef5c3ea2536f2b977f21e90b5adc705ca9b61ab02",
+    "scripts/updatesettingsconfiguration.cs": "f7619ad5771f215c1cf74854a24f2c220f8f89112affb4b578760bd9a9f2099f",
+    "scripts/usevariantswisely.cs": "5c521cf4dd1786a3fae11d1401bb05e8e584eb2c40a83fed624d8fc042563068",
+    "scripts/variantatlas.cs": "2c0cac488c6ee4c805d9f88884f5aa476104c787e6c6e7853d1514cfda57cc86"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "light-scene",
+   "description": "Sets up, repairs and restyles the lighting of a Unity scene, from the first lights and bake to a new mood or lighting that changes over time. Make sure to use this skill when a scene needs lighting, or its lighting looks wrong or costs too much.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/light-scene",
+   "files": {
+    "SECURITY.md": "84680b1dc46dea7c3fc5947056bd3f6d8fca4b06e5d15d0330c7781ae8d1b95c",
+    "SKILL.md": "f60582e17731886354924fafdc7cfeecffe51eef0178321c1e7f5350ad2c899a",
+    "references/animate.md": "0b0e4df845a6497c6cfbf3951d48e75c1de38aac26567489d7626d062bdd44fc",
+    "references/bake.md": "6f7523790be999fed0b76ca9d2aeed6b389c510deeb15d21b1912d6835310c41",
+    "references/diagnose.md": "ff88da901a62fc1e1f13ab3f0e72462292d30188f21b9b223002b473c00fbf6b",
+    "references/environment.md": "9b7f2f46391337c99a12fe5ae8592a0ea89bba3e437cdad49566a7df2ada1774",
+    "references/materials.md": "bfa9a7f9b45c5aba7b7ec664e96b63e72892abb92bf428c817369b92d4e59509",
+    "references/optimize.md": "5a8131feded44deae73b70d5d59fca5437399843004e4d95e8c6a73466705abe",
+    "references/pipeline-notes.md": "3f016c06b8deb2f4a0849538e63f33699c7a56672d72e35db36da30a38953722",
+    "references/project-conventions.md": "dbbf492a4ffe63462aa754c1cf1f889a8515d4887371951262e92bfc04378777",
+    "references/set-up.md": "593189e18f773d2038f0ffe3d0bf3b33893b78210031367fb52ce49328a117fe",
+    "references/style.md": "b0b841580479552b5bfd74103f076527fa2e98c7d1e6ffe087d96d41c974c918",
+    "references/terms.md": "5cc288ae89b5061130e7021c1f8d2d7000e640c338d62b87d79ec5de6918fd22",
+    "references/topic-map.md": "777d7a68c7c3b5c943a5b2ff961804831ca70c1dab42cfa48e1e1ed411764751"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline",
+    "urp-postprocessing",
+    "migrate-birp-to-urp"
+   ]
+  },
+  {
+   "id": "urp-postprocessing",
+   "description": "Sets up, configures, and debugs URP post-processing with the Volume framework. Use when asked to add or tune effects such as bloom, tonemapping, depth of field, or to fix Volume overrides that don't display.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/urp-postprocessing",
+   "files": {
+    "SECURITY.md": "2cb848ffd574eb70bb7626bee898b606730aee7ae6884e1d3a6781954218dd94",
+    "SKILL.md": "cd18364bd1bec0d412fc7b1574296ea3b71a0d95750e3aa749110111c428c9af",
+    "references/code-templates.md": "c9ac173e761a5f06fc0a170481479229a8a20f0faa1d79f2b07cc2c0441d0943",
+    "references/effect-reference.md": "63ffdb38717dec67f0a474d65dfc979fab703eecc305080b00197a41c7a88282"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "migrate-birp-to-urp",
+   "description": "Plans, executes, and troubleshoots migration from the Built-in Render Pipeline to URP. Use when asked to convert a project, scene, material, or shader to URP, or to fix visuals broken by the change.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/migrate-birp-to-urp",
+   "files": {
+    "SECURITY.md": "f3b1d598ee0f7b1056a37a6c29a27cad01a0ce6f0b830fc0e4bb4ee556e4c092",
+    "SKILL.md": "8837f39db5ccbac3272e16dfdbd99469281e58560a0f14bda69e7fea7aefdeb5",
+    "references/assess-migration-state.md": "87e2c099ab5625f1ffbdbb84fdb21c39cad7d3a90b9731dc7c3e345abadce3d7",
+    "references/capturing-the-editor.md": "43d6f26f19bf8b1eba4c4392e012b01a8072b686c31e08f5c171215f7921dd3f",
+    "references/complex-shader-situations.md": "6bfd4915c343bb1543cb353f4f3040b5b5208fde432f99f796b25c7f5ee21abc",
+    "references/custom-shader-triage.md": "184ac06e23a002596276320575728e999ce0264009e9cf38f4f4dbc992e4c300",
+    "references/docs-map.md": "fee240218471d87d1a21d78745c457e0b3c5ca5fb5dd031d9b933c85bf570bbe",
+    "references/eval-execution.md": "6ec37037e9af82f1116b9da85c0255a2902b3c58d68b09ed09b6123834d34e0e",
+    "references/gather-requirements.md": "1c1034759316af6d7ccc4293467ca4fa1fc7137363fac456b09903a80e1d9288",
+    "references/implementation-patterns.md": "8a6cdf2fb798b1cd8ebc0b51956748ea9a040fa8d1259a7f5a3f91acdf2795b4",
+    "references/migration-gates.md": "676c8409d6978838909128adf83c31929393aa38ec691f1236e108d490b16137",
+    "references/migration-workflow.md": "0139967f1243d31d9a6ee80e30c4e006da50a6dacd85f1f2e551f283d64bbc6e",
+    "references/parity-validation-troubleshooting.md": "80da9066ca97115ded3221f6bf1315262b042236312da1439c20fc685f0b8bd6",
+    "references/quality-settings-map.md": "beeffa3aaeb8ae06ae898b1983cffcb29b3625e3476074f7d30b1c957ab5747d",
+    "references/setup-and-conversion.md": "40db427fb319fe0b54004826cf77282a253835ad1fdaae05caea549fa46942ca"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "shader-graph-create-custom-node",
+   "description": "Generates custom Shader Graph nodes from HLSL code by reflection. Use when asked for a new Shader Graph node, or to make existing HLSL work as a reflected function node.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/shader-graph-create-custom-node",
+   "files": {
+    "SECURITY.md": "d7cfa7a4820288c550cecc873037787528fdfa990bd13105a4e2bc54f40296f4",
+    "SKILL.md": "b4bee613aa5bbfa6f56e4ef9172dfc40e38e3b299889619c1ad681e1e1e93d17",
+    "references/all_hints.hlsl": "31952ec9470c39df41de3d47450922017a3290e3facfa5f0495e4845a4ff8a5a"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "validate-urp-render-graph-renderer-feature",
+   "description": "Reviews a Unity 6 URP ScriptableRendererFeature that uses the Render Graph API, checking resource wiring, material binding, execution structure, and best practices. Use when asked to review a URP Render Graph renderer feature.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/validate-urp-render-graph-renderer-feature",
+   "files": {
+    "SECURITY.md": "9d19187cbcf3b529a52bd414e584efe06d79b9dc392691caf5a2ef3d74d88cd4",
+    "SKILL.md": "30c2c946cb5cf696ae3a69b891980317d914338426363272f3bc93fd144f4ec1",
+    "references/api-reference.md": "b60b8a6201048ddd5d0c92694609abba2244d5818038d054084f838910aec5be",
+    "references/pass-simplification.md": "cbd9757077768306464afd9527d458947eb4d4f46af9443a098ce32efdd96ab4"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "optimize-audio",
+   "description": "Optimizes audio memory, CPU cost, and playback quality through import settings and mixer configuration. Use when asked to reduce audio memory or Audio Mixer CPU cost, change clip Load Types, sample rates or codecs, or force 3D audio to mono.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/optimize-audio",
+   "files": {
+    "SECURITY.md": "7e6befd4152fd2addae8d3ae4bea91130b216c40a6ec03f5d232fd52eafa8ac8",
+    "SKILL.md": "3ea1ab3e0bbf80516a616f7a4bbf4c9a54169b49a56f13f0d3cc7299856d4661",
+    "references/audio-import-api.md": "b0c1ca3469bbeb7a91ab02b483c3ae1caef9a9b0f16506ad5acfc42541d61925",
+    "references/platform-settings.md": "b41c355dceb442f6a91617be452056e398e0e26218b310ee8efde3a3393b5a64",
+    "references/troubleshooting.md": "5118a71516c6bb9c5d5c532ba89953696614a1ee7daa2354b0b7317095d7599c"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline",
+    "route-audio-to-mixer-groups"
+   ]
+  },
+  {
+   "id": "route-audio-to-mixer-groups",
+   "description": "Routes Audio Sources into existing Audio Mixer Groups, classifying each source by what it plays. Use when the user asks about cleaning up mixer assignments, routing audio through a mixer, or which group a sound belongs in.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/route-audio-to-mixer-groups",
+   "files": {
+    "SECURITY.md": "449ffcf446a1c7082c71d59254e318f9a8f36111c708729b396884e6a5431d4a",
+    "SKILL.md": "51b4dd647b018fa17163985955761d0a153356b8409ff5a5a0623ef3ac519166",
+    "references/api.md": "5039a04e298565095d86a792cff2e5aab0b9c3e155db9a11240145261df589f1"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "optimize-text-mesh-pro",
+   "description": "Optimizes TextMeshPro rendering, memory, and font setup, including font asset stacks, fallback atlases, SDF quality, and worldspace text. Use when the user asks about TextMeshPro font assets, CJK font fallbacks, or TMP memory, build size, quality or performance, not about translating text.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/optimize-text-mesh-pro",
+   "files": {
+    "SECURITY.md": "acb7a15a4058fb0db446e4829987c72c95e59d3513f74044149aad26571b0e22",
+    "SKILL.md": "466c1f0be86650107afbdbf1f2ae6a746528423d011b2ce85f5fcef24b2edfb6"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "optimize-web",
+   "description": "Optimizes Unity WebGL and WebGPU builds for smaller downloads, faster loading, and smoother browser performance. Use when asked to shrink a web build, speed up its load, or fix stutter, memory or battery problems in the browser.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/optimize-web",
+   "files": {
+    "SECURITY.md": "86010da8095951b4ceeb32a086ee75138b5c19c7b16dd0e46191ea8a804d58c0",
+    "SKILL.md": "5845fe067ad4111f9d159652d0be528d2a08eb688bb7d02137b15fe1e9580b50",
+    "references/editor-scripting.md": "3f52f56cd423c275913aa9ab691255ec9f8e12ebe205599b2b288547207ee767",
+    "references/optimization-areas.md": "9ed37eb81f99f4c1ce0544079c13ced24d861cb83158aaa957e58819951f6171",
+    "references/troubleshooting.md": "b0255e176b6aeb45f4fc4dcf18f91e77240e8a2fb520e12e23e4cd5f8b7fb0dd",
+    "scripts/WebOptimizer.cs": "968dbf4f23dbbab5317408817cfe070f208fdc6855ea1711a9a2eac7d727c24d",
+    "scripts/toktx-examples.sh": "61c5b042550bd50518acf45f251825e1703b20a0232afe46692ef0417ffe4eab"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "localize-unity-project",
+   "description": "Sets up Unity Localization, including locales, String and Asset Tables, and CJK fonts. Use when the user wants to add languages or translate UI text.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/localize-unity-project",
+   "files": {
+    "SECURITY.md": "7987278ad6384f02dc3039151f9e96a65fe60ee3aaf64fbfaefb3c719e9aacbe",
+    "SKILL.md": "8f327643d2c37fbfdf5666b12d3ad36ed0ab0cbd295d3de0b6e5b1dee6a85121",
+    "references/api-notes.md": "9cd515c7a5f7e2cfc51728fbabf1274e210a2c52680d6fab04800aa7395dea6d",
+    "references/cjk-fonts.md": "6a668a298f2b3c13040606b953f6b2f3beb57a686df50bbeeaf526afba5b739f",
+    "references/docs-map.md": "e851815de07b159c1d2c80c93418229746df48baab9d7e9c772b74be1306d73e",
+    "references/table-completeness-check.md": "5edbe11028287f3f9549d307b50359546f270fb8f0cf9e61f248591af8e1dfe4",
+    "references/translation-strategy.md": "092d3be9dad4b67a10feab7b1073aff1064c48c7cbeb25bf68293d269a9812cc",
+    "references/troubleshooting.md": "801d3dedf1968a700ae77c913a6fbb9ec32ddd6d6992915587396e77d492a8ee",
+    "scripts/L10nBatchProcessor.cs": "4ad80241132e25e1541561c4215804d23002bd4650f4f48291c486f5bb8caba4",
+    "scripts/LocalizedFontAsset.cs": "d438d7d83b04eba13aec8e8ef1508d17119a77a06fa678984e6dc9ada3574980"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "build-multiplayer-game",
+   "description": "Builds Unity online multiplayer, from matchmaking to gameplay sync. Make sure to use this skill when the user asks to add online play, host or join games, or fix lag, desync or connection failures. Not for voice chat or backend features.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/build-multiplayer-game",
+   "files": {
+    "SECURITY.md": "a2430276749e45ffb6f10f55aa1d1b0017ab4d82f6e64bb0a9f8eca5ab6e600a",
+    "SKILL.md": "f2e6322962a55513ce3d6147680023f933f2c65889d262b0a5b89ea775f35569",
+    "references/architecture.md": "864da802a0919642fb3c20a4cf431616f4d6dd8bb5bdd5fef3976b6c2b285db4",
+    "references/choosing-netcode.md": "99a22b9e43ff8c590e96d0bcf59446599b79a2514b923913ed0d05b5b1d840ed",
+    "references/dgs-entrypoint.md": "3295785bee27543e4db512a37aefb29284f6549912ff5319d0cceb8d97ba4f91",
+    "references/entrypoints.md": "6170d8e49418ce8b43e0e4568066243589650ac015a9418957a10a96906ff2b2",
+    "references/examples.md": "1ebfe75fbf1b038843202742b05725c3a5df7554f332be9e43aa19584e1fe4b2",
+    "references/ghost-authoring.md": "2abfabf9f2e72f54387171fa7bf121b06ad50eacedfb9f8a21aa8a2745c96a69",
+    "references/implementation-fit.md": "1a9d53d520d379a327e46d41d5b6a3bc3f9752f8165406f1f64558e492b98731",
+    "references/link-cloud.md": "8932250171d88749fadf9d005dc6ab626f5aa4fb41e8f1272da643d6efa2c235",
+    "references/multiplayer-play-mode.md": "c74b3af2eb5169a51496fd194b6bfa2b2c5d247b43e0f540d569f0e92cb646e1",
+    "references/netcode-for-entities.md": "f37ff56837d02a399e18d4c41036043868c7fdf12f716b2e9cc85c7bc903b13d",
+    "references/netcode-lifecycle.md": "d806937dfaf14115e029a82aee91552971d4d16d8e89c3f43471a45191316596",
+    "references/performance-and-scale.md": "15cea08d224db5ac0d984886a82a8434a0d0fdf1d0379d15e3063f00a2f4a0e1",
+    "references/session-connectors.md": "5d19e8bcb478125799ccae1214cbb4c69398de359df38168b3aab626fe87b642",
+    "references/syncing-gameplay.md": "52a037867e037517d9a09093f3d3a2e102d4a6520400e2aa131690ed39b43b07",
+    "references/underlying-services.md": "0c4fe18d64addd19fc315b2afef574708f1b9954abf999d66546afe83af9694a",
+    "references/verification-gate.md": "7b94eb3345d1cfb8b4b4bf8a36ea8277e1460fe7067e94e12be269f36ab7bb64",
+    "references/workflows-prerequisites.md": "d650c3fbf858a6e1f4bf74cabc84656ef21ff996df2ed19ac9aa8c7482722d88"
+   },
+   "companions": [
+    "unity-cli",
+    "setup-vivox-voice-chat",
+    "build-live-game"
+   ]
+  },
+  {
+   "id": "setup-vivox-voice-chat",
+   "description": "Adds and configures in-game voice and text chat with Unity Vivox. Use when asked to add voice or text chat to a multiplayer game, such as team channels, proximity voice, mute controls or private messages.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/setup-vivox-voice-chat",
+   "files": {
+    "SECURITY.md": "b67cfb30c1f6d872702cd123b6991ad2eae21df7ecb3e461fbc36f3c81078ac9",
+    "SKILL.md": "5e114afab6fbc473f45f9ad7d841d977bf73e0b8fe5bf4c8a918f5e9cc22c5ea",
+    "references/events-and-participants.md": "74e49ce7a623bb871e2127ad4ed98ae3f69122c9df67bdd363743367688afb51",
+    "references/init-and-login.md": "4a7b386ff724876fef7776e7c8741666c6c8aff0a673569e4d66953926f5406c",
+    "references/text-chat.md": "9c5c72d36b9e6508893b03b321c9bdd42a8dde65cbce5b92d6698f5ed6ad63aa",
+    "references/troubleshooting.md": "49863e3d47e0abcac043e2eb97032be7ce3364830ecbb032c0cabb5796918ace",
+    "references/voice-channels.md": "1bbdfa1195fd2b0e4ab18a7fd41b38008d4540dc644d0c1c7b5092a6b8320842"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "build-live-game",
+   "description": "Builds and operates a live game backend on Unity Gaming Services. Make sure to use this skill when the user wants sign-in or sign-in checks, trusted server-side game logic, player progress, remote config, achievements, battle passes or leaderboards.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/build-live-game",
+   "files": {
+    "SECURITY.md": "8b78ff4c6e4f0cd1fc8960931957a85c308683b656387a44199e8db2a0bd4774",
+    "SKILL.md": "a3c385bd61e2171c6807c2e4b1634475817a91bae3522d87573903ada6c41dee",
+    "references/achievements.md": "d37f76835e8f480cfaeb580b435a74741afa5828f0dcf6d5c4289a7e4efa320e",
+    "references/apis.md": "033c8dad9a0ba8f6f7983786de64dad3f3260d0a6824e7f76d8c850f0ded17e0",
+    "references/authentication.md": "ada9fb6f8085bbc8b26cd2938a43529e5b2a5bd75c130287d3f4954e25516402",
+    "references/battlepass.md": "1b33460168483af9d5176de0f46ec8a2b1a79a7bf91577539473bb860125574c",
+    "references/blueprints-and-samples.md": "44e9e71d32bc1235ea8a220c60f9e06d69d8136ce7a66072d78308e3188308ab",
+    "references/cloud-code-cloudbehaviours.md": "54185fabddfc15cce285f537ce8933f72f8a7ee7f810ded924a47bc31712efe6",
+    "references/cloud-code-modules.md": "47da3f9bfa81b3754d02a1e45a1f1d4fca8c7a725a7c08175f5e3f04685d2071",
+    "references/cloud-code.md": "96cdccd06b9366ada5baeb2f4301e587951c129441b4960302ac220acd6e0286",
+    "references/cloud-save.md": "1ae58618df46176c4e7a50ee8dee482f5d141c5d5f74e71142428d90b32d290c",
+    "references/deployment.md": "d1c513a95c4c922956a2c8b181214464e1ad013f96c5b659709816af88f8d4bf",
+    "references/link-cloud.md": "4e2918dd3180344ff382e713d26c972a3d3726f53417ddb3df299b62b3f0cd1f",
+    "references/player-account.md": "029c3afdb173f207624044092123e575dba49dbf35c9244628129e8127cb5ed6",
+    "references/remote-config.md": "570f1a1aecded566460ea6764af8fff3bfce258159d67f827fa084cf201c2473",
+    "references/tooling.md": "c2038e438c7b329bc3a42fa225fbd37e24730051255fbdf7428e7679af43bf38",
+    "references/ugs-cli.md": "c1b7c0aa6ab4380cb5cfb8d53eca4c764aeaabfc151ee03322a4b04dd812a0db"
+   },
+   "companions": [
+    "build-multiplayer-game"
+   ]
+  },
+  {
+   "id": "implement-in-app-purchases",
+   "description": "Implements, configures, and debugs Unity In-App Purchases, including subscriptions, receipt validation, and direct-to-customer payments via Stripe or Coda. Use when asked about real-money purchases or microtransactions, or migrating from native store billing, RevenueCat, Adapty, Essential Kit, or UniPay.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/implement-in-app-purchases",
+   "files": {
+    "SECURITY.md": "73c9deadfca86b9c3ca142628de1329cb68708b0bfb2fc0d662c5be52081980c",
+    "SKILL.md": "0b465544c70697f31e739cf159ab10837cc3cbecd2c8d0809c0c35936be90e7e",
+    "references/api-notes.md": "3f1d7475f63193b6bb0cfc6ad6c7ded3d8aa022c846b1ed6a4cf148bf87712df",
+    "references/codeless-catalog.md": "608fa50208d6ff7f56de894ebd30ae24fe742eafabe9d4f9829da55c5e53b9b5",
+    "references/convert-adapty.md": "5db08095167d9c32dcefa9bc00a9f14617a5119286551ab3bc3e5fa2a5044618",
+    "references/convert-essentialkit.md": "807e5ce4352f0db8a66b6922b4d0e52822bdb9a758d29d7d0fde0e4de33f2839",
+    "references/convert-revenuecat.md": "76ef4d27156b167db436976a5527157829e55bb53c147601b1f2d0fc566ace5b",
+    "references/convert-unipay.md": "860385baee4d870e7fe005100a4b615efa16357e8b2325af8d2731cc10bfe703",
+    "references/migration-v4-to-v5.md": "6d4a7bccc55e097f31b4782e14a9f3d45987391e72c4ba31e94318a8fb5e7d5a",
+    "references/path-add-iap-to-new-project.md": "c5c1d48e1e5ef46fb5c950f13c799ce987192e408cf227859fd5672c94c9e209",
+    "references/path-convert-native-google-billing.md": "7b27eeb3878a47884650d26c4d8f3e36c8bc6788e7c9b6bc92213b3fb54e8be9",
+    "references/path-convert-native-storekit.md": "21c4e4f240590c9f6882922de8906ad633337b16e9e127b166df8e7336e1d44c",
+    "references/path-implement-iap-d2c.md": "516baf3682190647169a0cb440ab69c0dc8c536387c5aef7f4dc88bd9ac8e055",
+    "references/platform-notes.md": "51cd4711ff7f200508e2ca583497dd623237ebb7aa80658369134c68170ae5fb",
+    "references/pre-check.md": "54d3bac256ded24c6bd2758650755395ba8f1ef5af913fdd3110560f1ac3b7e6"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "levelplay-unity-integration",
+   "description": "Integrates LevelPlay mediation into a Unity game and proposes where ads belong. Make sure to use this skill when the user asks about adding rewarded, interstitial, or banner ads (even from one network or without naming LevelPlay), ad privacy settings, creating ad units, Android or iOS ad build failures, or migrating from Unity Ads or ironSource.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/levelplay-unity-integration",
+   "files": {
+    "SECURITY.md": "460370049bdc86c0ff519ac8bef25874554fef5f96e32856cdfd87bcf1cc2e9a",
+    "SKILL.md": "b022bd7f64c2d252a600a9539c84dc4ec5f3527627fea76b11cd72e84e8ac015",
+    "references/CHANGELOG.md": "5c9fa962d1eec2ad06dfe37461065f22520e49ae9b36531b7b3581f6aee3315e",
+    "references/banner-api.md": "28f0d004556bc73434082223a9883ecabc34f14ebc66cb56937e8cfb531c2678",
+    "references/best-practices.md": "b7cc589e9675419639c0f77ea8d97aea4a40a1129bd42f5b8fcd5d7da856832b",
+    "references/dependency-resolution.md": "c7842151b6bebe11147dd40e1f5fb7dda0e8c8df0a6843746c394193ae2b2df1",
+    "references/docs-topic-map.md": "575bd4ccdc5d217300d0952709aec7b613dbb5ff7f33e1d49d657da84638b30d",
+    "references/ilrd-api.md": "1fc55de1399f3ef3736368cba95e21f5f1c9965f8af72eea4c86e4c7adc92e6e",
+    "references/initialization-api.md": "0702f870a7f538186c547d16707f3f1cfc783b207862a164fb5bbeee99f9bcdc",
+    "references/interstitial-api.md": "649c0fb0f620fd6a68c8535d50aa22d2de2c0aa955854f97608e1920655e51a7",
+    "references/ios-setup.md": "3b7fc29a1c997e70f53cdc30355d43730893865da65d575fc2517520dae3dbd0",
+    "references/management-api.md": "6f6ea40e480588a95ad88ce4254d67c546781bddecc6962aca13b7936d76c700",
+    "references/migration-sdk-9.md": "d2b83d360c43459573279e458d472c76d0eff3e75ed9405d1359f3c6deec363e",
+    "references/placement-strategy.md": "002b8a9c7c1341204fc3669eb1f5c1bc53a5d832b5160a727cf9b8b1fdf085ff",
+    "references/privacy-settings.md": "d7973dee063d49435295328eea94276acadb5c3ce5057ab49fb60e9fb08bb0f2",
+    "references/project-inference.md": "6136ddab9bb9e84a02a95cca494cdac82c77b07f8f45de427784ebaf8326eb51",
+    "references/rewarded-api.md": "2701581fd12fa9cc3226eb2299c842d56dd96439af75c3661aa58ba7297298f6",
+    "references/testing-and-validation.md": "192db27372909fde29d9e42c18e1aeceddc76512e154d2083c03ad2082c78825",
+    "references/troubleshooting.md": "5f563a5ae2095b6b33505350bf7584fe8c11623a35815c77be2cceafdff8b79e"
+   }
+  },
+  {
+   "id": "instrument-game-telemetry",
+   "description": "Adds telemetry events to a Unity game with the Insights Events package, covering retention, level difficulty and economy balance. Use to instrument, add, extend, retrofit or fix game analytics, telemetry or tracking, or to migrate from Firebase, GA4 or AppsFlyer. Not for querying or exporting data already collected.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/instrument-game-telemetry",
+   "files": {
+    "SECURITY.md": "311268f57c037972c6f8a83cf32235b395a455b49e6f7c4583ba8da181c1991e",
+    "SKILL.md": "ce7c65333f5adf0489faccafee729e674ad0562e9cd5c1f6dc71530e5d27a373",
+    "references/api-surface.md": "2dec79907d027c8d8f27206b808334c4abe8224f426ff0b271eae7378eaa5b49",
+    "references/decisions.md": "0e042e43b19a7489e8dac748d47f49fddca30f83a0225965fbd3017121a03c51",
+    "references/identity.md": "90cdc5f3e24b11b9cd37587911e1b9fde43dacc44cd2b0dffdfa7a6626589aaf",
+    "references/mapping-rules.md": "e2cc9f595542b8ab7c1d94ab97ac08de24b43b0f2d700058fd8bf38534d6af85",
+    "references/native-shell.md": "68e285c5fdcb6a0d0ce0969613de96a4c0530608f7dd5c60e7498ae150194b18",
+    "references/pitfalls.md": "a6a4e0bfef30c6a120a5d8cb685aafbdbc1c398c906a896de591c15fd89fa94d",
+    "references/placement-rules.md": "3a5c0f3b280bd31c38dc675bcf6ff73d373183ab6718c167f9fac984e6300f81",
+    "references/project-states.md": "289dc67980458f842e2cd0a15066fd1776fe7d789788486bb9e80bf991649d43",
+    "references/registry.md": "5f2b7628939e161afd80229e5ab699c37e01c5659cfd8a0107a242f801713c0a",
+    "references/retrofit.md": "55dab632c93c0b57efdf79bf794adaeccd884d763af410059dccd8e8d4e868f2",
+    "references/rulings.md": "19d214a6aa64360cf891d685548c2c1c55361a1816fc685af77793b5a630fe37",
+    "references/survey-procedure.md": "ffd3e2daf16f0b964ac52085740e90e80b6f741c823b2923aed275136b61540d",
+    "references/verify.md": "b363310b923c6bd7ffd08e9aea158214c661a7b01752744a17f61780138b22b3",
+    "references/workflow-details.md": "f0e9669d00a30622dcdcd9d43652258bcf3370c1979cbb4ac2f72309a9e747e4"
+   }
+  },
+  {
+   "id": "manage-cloud-build",
+   "description": "Sets up Unity Build Automation build targets and diagnoses failed or slow cloud builds. Make sure to use this skill when the user wants to set up cloud builds or asks why a cloud build failed or is slow, not for local builds or Pipeline Automation.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/manage-cloud-build",
+   "files": {
+    "SKILL.md": "9ec3dc843ace8f5922d04b759ee4691096d7af44292d681d23bcbe431bd1941e",
+    "references/analyze-build-failure.md": "377d312d11a0a787a47a8b815a2893ea1f6047d679f5c4bb3a1e85d2630feec9",
+    "references/analyze-build-time.md": "516ca3d7a270cdb2907ba752cb168d43d0dff3d880e49a6ee836e9cd49883cef",
+    "references/build-time-example-report.md": "1382c9de1eaa191a7f0a024be02bbd39460286746162c81a12652f4bdcb9b144",
+    "references/build-time-scenarios.md": "837370b946e4a129663b7660e0c6c08bd9e2f3429d1eadf340d189fa6c28e713",
+    "references/create-build-target.md": "19891433eeaea65e8be6219edc1bf9d1977cb60f8af3e29ca1acdb1c7cb8d6bd",
+    "references/example-report.md": "86c602da3f9ce35a10881f5b61369716ca91bed5bb58a3a59fd6f75d1f91836e",
+    "references/failure-knowledge.md": "2fc808379ea11b8103a9e3a6e84df38ac634fb61fdd27a99be115670a081cc9e",
+    "references/source-control.md": "b36edaa370df402a9fa7c55d9f8a4951aabb629e92d744be1e44bffc9af108e5",
+    "references/target-settings.md": "20aaf3341fe6ea282af0af97cbe049bc6dd2fe347785924abc4b235ee11acbe6",
+    "references/topic-map.md": "7c8aea6af3df8ba1f1bc19849a068ef0fdde2b2d79aabb481086b22cacb761c9"
+   }
+  },
+  {
+   "id": "create-xr",
+   "description": "Sets up a Unity project for XR. Use when user asks for XR, OpenXR, Quest graphics or XR rig.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/create-xr",
+   "files": {
+    "SECURITY.md": "c206db181274271a25e7f7d28f652e198971be80d5e6de4e0d280694cacbcdfa",
+    "SKILL.md": "a53c05b794f4c61b84623f46cbcb1444f077008ca4a497567bbce27faf149498",
+    "references/eval-guide.md": "3f787987ab3f2960fd421004e5845d28d7fd4fc86afe1d310c9f2c0df951880f",
+    "references/meta-graphics-setup.md": "6fd48e77aeb231143502fd35585ea31a6e3078619c19401cf5b92c6871777dd7",
+    "references/rig-pitfalls.md": "fb45f3906cdc122713190e4a346d7b666946f146269dc56dd6c80a3132de40b6",
+    "references/rig-recipes.md": "88667b1800074081f936c56137c8d34bf9c392f6539f061cc8bfa690b7c88ddc",
+    "references/rig-structure.md": "958390737b1cdc9180b63baaa42500c319a1b2568774a8acf713e9f2b6515c3a",
+    "references/rig.md": "287834c964b7c6c6919bc46c7122a30abf6749f9435c5a17f48a4ee42c4508da",
+    "references/setup-manual.md": "d416dc411aff4e37847d5b92aa37cda6515ce34a77aaef2e46b8392cdce43ed9",
+    "references/setup.md": "dc0b3083bcabe5154917daed6369fa32dff1c6932ed7fea1d68c82e81ae0945d",
+    "scripts/_eval.sh": "dd0cc1f122c35404bb1151382d745101996574c3df0e46bb7d34bd5492391524",
+    "scripts/dependency/com.unity.pipeline/0.10.sh": "c11281e9f2b219347c1bd8d7d260a831807e970d6f849d845ae2f0a46daec7d5",
+    "scripts/dependency/com.unity.pipeline/0.9.sh": "22735499a32b4ce456ac1d0e6d11794d62f6d302127f864ef21551dd3cd6dad8",
+    "scripts/dependency/com.unity.pipeline/1.0.sh": "459bb8b0df42c5f8b076fa533db217bb2532df143a319c0d9c8e17de60fe3133",
+    "scripts/dependency/com.unity.xr.androidxr-openxr/1.0.sh": "d05eac44a6b059d620a859ad894d210230e589a0babf1287d1fa4a362b119c76",
+    "scripts/dependency/com.unity.xr.hands/1.9.sh": "30e02e8e42320b0ee2432d76b430d5377b25481f8776c3201b4567b90bac4eae",
+    "scripts/dependency/com.unity.xr.management/4.7.sh": "503650d0f2438f8e501c8f6ae9ea5f74fea0b3d461d2bed7910c7b671b9990df",
+    "scripts/dependency/com.unity.xr.openxr/1.19.sh": "87ad4ddb7ea12f6684f0bc9862ab97e49255a2bab0be50bd580ce7ad88fd63a8",
+    "scripts/dependency/unity-cli/1.0.0-beta.14.sh": "5be9872090d642dd956bb1e35eeeb7c90d348e7d9ce4ecf4b0702f334c9ff547",
+    "scripts/dependency/unity-cli/1.0.0-beta.8.sh": "8d3526eb12b81130250134a65b95b81adc711f408cb423d4d4126f62f3409315",
+    "scripts/dependency/unity-cli/1.0.0.sh": "3a32cf662c7193fdf79f6c7d7040a331b74a5cc2270845735740b1d065ad7947",
+    "scripts/dependency/unity/6000.0.sh": "3804c42b037c59afc1bd0c2af728a719ade42eccecbebc1947b6df09bc6250df",
+    "scripts/meta-graphics/check.sh": "a7d20ed3dde8ba92252ca537c131cf20a120fc31917baf0971217a9b32a10849",
+    "scripts/meta-graphics/meta-graphics-setup.sh": "00a38f54850aa65b2aa4ea3aa63f3db1666c98f42f04ec37465cf39b70ceb629",
+    "scripts/pipeline_check.sh": "17333256779401eab831b5c823f185e49cb728f3df2c2af00554f73a62846782",
+    "scripts/setup/1_modules.sh": "0d29aecfdb4c56f9f26b08c68fd6dc653614bc79644c252eea9d5ad8ba74b94e",
+    "scripts/setup/2_packages.sh": "a2f6fbc4d4938b878aa8ff50143e65191de241b4aace8c85fbdab370bb19e1dc",
+    "scripts/setup/3_build_profile.sh": "078d51bdc544072c97bf0338ebab5258f5417020b6a65bb74aa71b171489632b",
+    "scripts/setup/4_openxr.sh": "91d6aecc63d86acefa10be0c168e0fb93148bd4387159c712007747acecc9b50",
+    "scripts/setup/5_player_settings.sh": "eea92c33dde8b23285d7b7d33df029e3c7dd8499dacd9f61c5a4c5f63ed3863d",
+    "scripts/setup/6_validate.sh": "b537bbc8aa7505a0dc754ac10ed339de6040790b93e8e8d15c5f48b416f25b30",
+    "scripts/setup/_lib.sh": "9748a7f1b6594d91858a28826bc3ccee211190541ddb2419f23f9007519f022f",
+    "scripts/setup/check.sh": "ae7fa04526100fdd63770bf87e070158541526123f8a14425c1941a614e881d9",
+    "scripts/setup/setup.sh": "033e6f1746259e9ba0a085247616417112090e1e6a5c5ae3a5db6fa5b8ad014b",
+    "scripts/status.sh": "134cac81a11e5e48f1aa69fb2275966283302d13f916b0dc3390cb8d63099ce4"
+   },
+   "companions": [
+    "unity-cli"
+   ]
+  },
+  {
+   "id": "build-gtk",
+   "description": "Builds graph tools with Unity Graph Toolkit (GTK) on 6.6+, state machines on 6.7+, and importers for runtime assets. Use this skill for graph, node or state machine editors, or GraphView migrations. Not for Shader Graph, VFX Graph or Animator.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/build-gtk",
+   "files": {
+    "SECURITY.md": "d56a0f5064047849c8c15263e00ec8023dbe12c5ab7d4e217a07eed2041fd19e",
+    "SKILL.md": "3d159ac44a56cd7f5782c20fa667c965840d3cfd70c070adf079029d6213be07",
+    "references/graph-api-gaps.md": "6998d4c0954353b1f7a7c3826807e3ca79e364bb2d3f9b45b697eed471f3ff88",
+    "references/runtime-and-visualization.md": "be359b14fd8aad09fc7ecfb1d78ada268fe160af30779a42e38be3cf6daab574",
+    "references/state-machine-api.md": "3ff9ef7a397eb4a402a1ea7c8f13fba73fff8d6e4c1be7ec8c9a2a66f287cf49"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "import-and-optimize-cad-models",
+   "description": "Imports and optimizes CAD models and point clouds with Asset Transformer Toolkit (Pixyz). Make sure to use this skill when the user wants to import CAD or point cloud files, or build RuleSets, Actions, or LODs for them.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/import-and-optimize-cad-models",
+   "files": {
+    "SECURITY.md": "7978020344b44dcbf4ffda556cc77ffbe63c4f7463ce7420512ac0b2cd0c5f58",
+    "SKILL.md": "d83dbb57ec7265acdd4e353f757ea370865e93bc638e3ccc8d46e459c201efd8",
+    "references/create-importer.md": "080c085c9df90bb6d1f32c7bb6af39a9b70063d3297f30cda9f1c74bc4cd8312",
+    "references/lods.md": "66059c25b17cce5820890017c0a11294da2894dd31c4935666b0edb5b8f73cd5",
+    "references/rule-api.md": "b502ad6b4d5742fda94ff40be1bf87d22e34b5254b15ffe46e3aec1b585b4664",
+    "references/ruleblock-api.md": "f1707dd4ac895df9c8e09103e9fc7ff26ec98d7dfdf56a5b867d62e426f75602",
+    "references/ruleset-api.md": "c03ee20330dc35bba749aa9a78543fb575c2df34fa3b558622b0ab60054d6c3d",
+    "references/rulesets-and-actions.md": "6232fb0a58921467b2d62ea0b6bd6d393f2b7f52a26067bb1c52d539841d2e09"
+   },
+   "companions": [
+    "unity-cli",
+    "unity-pipeline"
+   ]
+  },
+  {
+   "id": "transform-cli",
+   "description": "Drives the Asset Transformer SDK (Pixyz) with Transform CLI, outside the Unity Editor. Make sure to use this skill when the user asks to convert (e.g. STEP to GLB), optimize, render or export CAD or 3D files, run a pxz script, or test an SDK build.",
+   "area": "Unity",
+   "stacks": [
+    "unity"
+   ],
+   "source": "Unity-Technologies/skills",
+   "path": "skills/transform-cli",
+   "files": {
+    "SECURITY.md": "895a7e22c01f936045772f997fe58a5c7e9188791366b918f8d6523373fbeda2",
+    "SKILL.md": "a9bdac55acb1f429d61da211fc77e84d1ae694be8c42a72ed836a0fde5da394b",
+    "references/exit-codes.md": "08a952da4598ba964b7eba0d5184a760426137622f3c13a9a9d00589298fcec0",
+    "references/named-sdks.md": "9fd9df74ee489e91bcb256fc4fcc9de87e784b80c04203d015790eeb1b438b47",
+    "references/scene-editing.md": "19f752bd08e7705cce52aa8d54cff999cb01068461aac4136cadbf2520878965",
+    "references/sessions.md": "745bade32608df2e224a6d858f98ae3eab101d32164c29383ead99f7bfefd46a",
+    "references/troubleshooting.md": "c973d4b1d386c6a3ecb38af62d8e698061805410155621ac107cd6d61d7d9594",
+    "references/workflows.md": "38f99fb86ccdadfae5a14e42d33e48ebd18dc58b3c8eaa8e35d492af2048e8bc"
+   }
+  },
+  {
+   "id": "frontend-design",
+   "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+   "area": "Web",
+   "stacks": [
+    "web"
+   ],
+   "suggested": true,
+   "source": "anthropics/skills",
+   "path": "skills/frontend-design",
+   "ownLicense": true,
+   "reviewed": {
+    "date": "2026-12-27",
+    "by": "Claude (AI), full read"
+   },
+   "files": {
+    "LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "SKILL.md": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+   }
+  },
+  {
+   "id": "mcp-builder",
+   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+   "area": "AI",
+   "stacks": [
+    "mcp"
+   ],
+   "suggested": true,
+   "source": "anthropics/skills",
+   "path": "skills/mcp-builder",
+   "ownLicense": true,
+   "files": {
+    "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+    "SKILL.md": "b483b56d6673134497e45489c317f26ae0f1429c194db0297e43073e17e6748c",
+    "reference/evaluation.md": "8c99479f8a2d22a636c38e274537aac3610879e26f34e0709825077c4576f427",
+    "reference/mcp_best_practices.md": "80fb4369a349447cf18ecdd7494fe7938b6065377e9f08c077cec411093a3007",
+    "reference/node_mcp_server.md": "ee3c95d812e450f6168b734390d0c9ef6f8ebeef041d73a122c972dfbd4d476a",
+    "reference/node_mcp_server_v2.md": "49b2fe48f33910b743ae3a56353fffa5d5f252f531053f24f2da4e5914c0d3aa",
+    "reference/python_mcp_server.md": "2da52f77e675191014ca2e146a4b95aa04d0ca7dd7e2b100322df15ade685e80",
+    "scripts/connections.py": "9403668a2041568772082a8b334122c1f88daf0541fb393af4522d0094a47a6e",
+    "scripts/evaluation.py": "49ed1d17cdce5da101b210197740713f49b935c29d4f339542a14b132658e6f7",
+    "scripts/example_evaluation.xml": "9272b348ddcc4b06ba562367ccd0770e018158c0068ac5116d5e34aaeff8777a",
+    "scripts/requirements.txt": "d5d7558b2368ecea9dfeed7d1fbc71ee9e0750bebd1282faa527d528a344c3c7"
+   }
+  },
+  {
+   "id": "skill-creator",
+   "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+   "area": "AI",
+   "stacks": [],
+   "source": "anthropics/skills",
+   "path": "skills/skill-creator",
+   "ownLicense": true,
+   "files": {
+    "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+    "SKILL.md": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
+    "agents/analyzer.md": "bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a",
+    "agents/comparator.md": "fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e",
+    "agents/grader.md": "57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a",
+    "assets/eval_review.html": "ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452",
+    "eval-viewer/generate_review.py": "fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb",
+    "eval-viewer/viewer.html": "a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa",
+    "references/schemas.md": "8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/aggregate_benchmark.py": "123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa",
+    "scripts/generate_report.py": "13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453",
+    "scripts/improve_description.py": "87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80",
+    "scripts/package_skill.py": "1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f",
+    "scripts/quick_validate.py": "67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365",
+    "scripts/run_eval.py": "43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f",
+    "scripts/run_loop.py": "7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21",
+    "scripts/utils.py": "3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1"
+   }
+  },
+  {
+   "id": "playwright-cli",
+   "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+   "area": "Web",
+   "stacks": [
+    "web"
+   ],
+   "suggested": true,
+   "source": "microsoft/playwright-cli",
+   "path": "skills/playwright-cli",
+   "files": {
+    "SKILL.md": "5496dc89594cae778ee7b06d96a7ad494419e1d6a7cbead885737da4840f683b",
+    "references/element-attributes.md": "bf19aa4671e0a50a0fefa9c790f39124e803060eefe395042b723c29fcb7faa2",
+    "references/playwright-tests.md": "c5b0719fef2cfdff50bd744051b2f9afc119775db4b48e9b2882c1cf3886797c",
+    "references/pr-attachments.md": "24b118e74598be72e73e24fe223d295b9099c85b1860a7c8f6e5690c9038fa2a",
+    "references/request-mocking.md": "659d700e0bdf3aab40ae6cdfc2fc79448e442d60314594b68ebc2e80deb3a16c",
+    "references/running-code.md": "eac97e0b77e723f8b1d7b64f276f92efa72f74453f45a805352d27ea1853a495",
+    "references/session-management.md": "227cb426f0f8aa4421917140dcb7631a621b15181584a38cf5b11ababf895b9e",
+    "references/storage-state.md": "71e90f774b5a7d61367f2336940f30be7c5693d43197b63d1154634b99ae5045",
+    "references/test-generation.md": "b9c5dda349a469b9abf9f10f3787135e6521f433f5743de399a164e14e76f7ce",
+    "references/tracing.md": "4e397e16e6bd92d8696cb815c4ee6dc4ce0be1da9e760e261a9c30b44c7857c7",
+    "references/video-recording.md": "3d20658567df37fdb35139a8a855e3d5595247aa5888daadd8635a1f56fcf5cd"
+   }
+  },
+  {
+   "id": "a11y-debugging",
+   "description": "Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing semantic HTML, ARIA labels, focus states, keyboard navigation, tap targets, and color contrast.",
+   "area": "Web",
+   "stacks": [
+    "web"
+   ],
+   "requires": "Chrome DevTools MCP server",
+   "source": "ChromeDevTools/chrome-devtools-mcp",
+   "path": "skills/a11y-debugging",
+   "reviewed": {
+    "date": "2026-12-27",
+    "by": "Claude (AI), full read"
+   },
+   "files": {
+    "SKILL.md": "e6e1620e4c1d54bef04c3de1bdabb327602b62b7b3db703557865eac84b871b1",
+    "references/a11y-snippets.md": "c793baf7309dbc18a8b74974cab3ca8eea8ccd496345453e29c34b5ffd58c552"
+   }
+  },
+  {
+   "id": "debug-optimize-lcp",
+   "description": "Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever the user asks about LCP performance, slow page loads, Core Web Vitals optimization, or wants to understand why their page's main content takes too long to appear. Also use when the user mentions \"largest contentful paint\", \"page load speed\", \"CWV\", or wants to improve how fast their hero image or main content renders.",
+   "area": "Web",
+   "stacks": [
+    "web"
+   ],
+   "requires": "Chrome DevTools MCP server",
+   "source": "ChromeDevTools/chrome-devtools-mcp",
+   "path": "skills/debug-optimize-lcp",
+   "files": {
+    "SKILL.md": "d6486b728d7c891ed67280d05880dc396499242b02f3041d9e62c8e83c1ba5f3",
+    "references/elements-and-size.md": "a99e9e5f93ad2e5b5b65e84abd2bb220e0560be66cc87059361f1d5f7ef2aed7",
+    "references/lcp-breakdown.md": "c63bb071fa465c41464446100f4afc069118eab9092cbec0b284dd452404a947",
+    "references/lcp-snippets.md": "6a57d7587c20412022a1854455cc79b06a4cfe430c365dcfaf11a059ee3d725d",
+    "references/optimization-strategies.md": "786691daf6216f1aacb0e2bafdc08ef8450067a392ab26814337ac9837c048c1"
+   }
+  },
+  {
+   "id": "chrome-extensions",
+   "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.",
+   "area": "Web",
+   "stacks": [
+    "extension"
+   ],
+   "suggested": true,
+   "source": "GoogleChrome/modern-web-guidance",
+   "path": "skills/chrome-extensions",
+   "files": {
+    "SKILL.md": "c67d9e4ba9da93ed0da8b0147235e5890aa24e659548f65b7765c5af0a470c3f",
+    "references/extensions/api-calling.md": "0c34c9b231f3d767b6961de6d1e87c4ca9535a4f6c2ed4dfe60bb48b73626254",
+    "references/extensions/auth-identity.md": "0a79f08a39a1835b7b7b7bf95e05cd33c4e4691efe6b75b1c59057260101fbd0",
+    "references/extensions/content-scripts.md": "9439394dc38f49ba1147cde2508741f16825f8659c2c97925b71abe6af104d6c",
+    "references/extensions/context-menus.md": "c69c6d409e7a1adb00786541f3a857e0770867fb23bb7aa6bb76ed35fffb850b",
+    "references/extensions/csp-sandbox.md": "3169a8f2f636a912212cbd12636a58337b1df07b333ea5818aec6eea50398228",
+    "references/extensions/declarative-net-request.md": "4b986713921da1a1e12dd68da5ee8684e43b8a084f323cced503bcb8dc8b8b03",
+    "references/extensions/devtools.md": "816bd0e240a6814713b59f045461c6c24e54502b302425abe463c34f932babf7",
+    "references/extensions/icons.md": "a996281d5482fa145a7912c92f71fe4eb582a0e91e674f9fef02379aecb0fce3",
+    "references/extensions/media-capture.md": "c6bddb3c51c0b0f36d302e7dfde9558dea5eb5febccda315e911119a6e08cea3",
+    "references/extensions/message-passing.md": "d4c4d84caa6761a5afb31f013ac780c2db157f3a14a23b6c0070730141dbf254",
+    "references/extensions/omnibox.md": "e310ccccc673bb4cb4c4ed42a8eb821af30e271145ee06db79f62649def4bd5c",
+    "references/extensions/permissions.md": "b9d248c90380a31d171429b6bb1c007f897647acb83f83c98e0018260d6ae299",
+    "references/extensions/popup-ui.md": "2a9567e5b431910702542707a09357f2031969238bda7807155dbecb1a317fb4",
+    "references/extensions/prompt-api.md": "f376c73354ec804dc00dc1e14d0fec8f19da79f5d7c141bd5a6b40d6e49e0330",
+    "references/extensions/service-worker.md": "6149ec9e5a1185486ba7157d631a24525b41377d4d2c4af13058ea2f6e2715d1",
+    "references/extensions/side-panel.md": "7e6b68b9aff6532495b8d89af097bb3c0f72b3a329c92a598be3ca50a43ed15c",
+    "references/extensions/storage.md": "208736186cdc606d4d98efe64ea17f1087f13755415360d59035879e7580dde2",
+    "references/extensions/tab-management.md": "f16f568aaa5015985a6fc03c748f2f85ab66284e510ed0e782f637f3ae492622",
+    "references/extensions/user-scripts.md": "9f77cbd366392ad64be07bb566104c79ff6eb0fbc2b3629495376bc7e23cd83d",
+    "references/webstore/chromewebstore-template.md": "52aad75138110ffe1b4d21aa1abe702ad796b7627fbb027a482d939c30b29e1b",
+    "references/webstore/privacy-policy.md": "70dda79e2d5e2d574b10c0121c2f9ea7ab6d644229af570d93c69042f2ef3f98",
+    "references/webstore/review-checklist.md": "5d13e2a60b823f82411ec97c75736aa1395dc387e1354c0c05b52a109c22c45f",
+    "references/webstore/store-listing.md": "394978cc316486da9a35a30344e380bf072db7d25b54f89a9f285d98660fafb0"
+   }
+  },
+  {
+   "id": "dotnet-webapi",
+   "description": "Guides creation and modification of ASP.NET Core Web API endpoints with correct HTTP semantics, OpenAPI metadata, and error handling. USE FOR: adding new API endpoints (controllers or minimal APIs), wiring up OpenAPI/Swagger, creating .http test files, setting up global error handling middleware. DO NOT USE FOR: general C# coding style, EF Core data access or query optimization (use optimizing-ef-core-queries), frontend/Blazor work, gRPC services, or SignalR hubs.",
+   "area": "C# / .NET",
+   "stacks": [
+    "dotnet"
+   ],
+   "source": "dotnet/skills",
+   "path": "plugins/dotnet-aspnetcore/skills/dotnet-webapi",
+   "files": {
+    "SKILL.md": "3f18e02562e380ab8ee0eeb4b8d9a1a0920ff44c56c8661fc1f4d5b30e22cf5a"
+   },
+   "companions": [
+    "optimizing-ef-core-queries"
+   ]
+  },
+  {
+   "id": "optimizing-ef-core-queries",
+   "description": "Review and optimize application data access that uses Entity Framework Core (EF Core). Use for EF Core performance and correctness reviews of services, repositories, imports, and background jobs: slow or memory-heavy queries, excessive round-trips, hidden SaveChanges, premature materialization, dynamic query construction, result-graph tracking, bulk writes, DbContext lifetime or overlapping operations, search semantics, paging, raw SQL, and model/index coverage. Use whether or not EF Core owns the schema. For EF Core, not Dapper or raw ADO.NET.",
+   "area": "C# / .NET",
+   "stacks": [
+    "dotnet"
+   ],
+   "source": "dotnet/skills",
+   "path": "plugins/dotnet-data/skills/optimizing-ef-core-queries",
+   "files": {
+    "SKILL.md": "37ce4fddc6571fb4852edbc056c7c0e5f5b94e2295af0ed61e2e703b662ce8f2"
+   }
+  },
+  {
+   "id": "analyzing-dotnet-performance",
+   "description": "Scans .NET code for ~50 performance anti-patterns across async, memory, strings, collections, LINQ, regex, serialization, and I/O with tiered severity classification. Use when analyzing .NET code for optimization opportunities, reviewing hot paths, or auditing allocation-heavy patterns.",
+   "area": "C# / .NET",
+   "stacks": [
+    "dotnet"
+   ],
+   "suggested": true,
+   "source": "dotnet/skills",
+   "path": "plugins/dotnet-diag/skills/analyzing-dotnet-performance",
+   "files": {
+    "SKILL.md": "66d06c577cf6cf55d548318c10bd80de3c8ee5495bea1f6d20d277ddde63ea83",
+    "references/async-patterns.md": "18e881ff7fbddbaf8e1da84cd46f182fa81c2c2c070915286e2aba671fcd3be7",
+    "references/collections-and-linq.md": "6911129ce735bd7c232ab75fd93fe5c4c0e6ddef911c0062ae974b33c76eeddf",
+    "references/critical-patterns.md": "ac17e1301a2f997a1be552d8efc5210b9b3c1ca30c71a5d60ed6f7d03d2e8290",
+    "references/io-and-serialization.md": "a9cb85c2bbfdce1059cc8e4c102d728728b79b8cb0c1d6091076bf79bca05c89",
+    "references/memory-and-strings.md": "917ea09f0496a59a15fe5abe2cea7b6ac38cf8d85e19b730bb497d35eb387d59",
+    "references/regex-patterns.md": "cfbd9bb1a4596b8acc537ed4a58d939237441e8716d5c747175cd8bc3b840a62",
+    "references/structural-patterns.md": "ee75e7da219e1d5fcc91c728babe9978793be97e37e01a78b51cc47316ecf170"
+   }
+  },
+  {
+   "id": "supabase",
+   "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, @supabase/ssr) in Next.js, React, SvelteKit, Astro, Remix; auth issues (login, logout, sessions, JWT, cookies, getSession, getUser, getClaims, RLS); Supabase CLI or MCP server; schema changes, migrations, declarative schemas, security audits, Postgres extensions (pg_graphql, pg_cron, pg_vector); debugging and troubleshooting errors or unexpected behavior on Supabase projects (HTTP errors, Postgres errors, RLS surprises, permission denied, schema cache issues, timeouts, Edge Function crashes, Realtime drops, Storage failures) and reading or querying logs (Logs Explorer, ClickHouse).",
+   "area": "Database",
+   "stacks": [
+    "supabase"
+   ],
+   "suggested": true,
+   "source": "supabase/agent-skills",
+   "path": "skills/supabase",
+   "files": {
+    "CHANGELOG.md": "4b9c9387871d7888f18e9c97a7d5691ea38e333401ccdcb0161d2140cb16b2d8",
+    "SKILL.md": "697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6",
+    "assets/feedback-issue-template.md": "ea211aa174c5a096fe76461f25143b8bc23f3bde3adc9e727cda38218cc8c282",
+    "references/skill-feedback.md": "09ad94c0291735dfc04c92557c8734fa259ec39e1d56bf2bd5c6a6529d838717"
+   }
+  },
+  {
+   "id": "supabase-postgres-best-practices",
+   "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changing anything that lives in a Postgres database: creating or altering tables and columns (including choosing column types), schema design, migrations and declarative schema files, RLS policies and the tests that verify them, indexes, triggers, database functions, queues and scheduled jobs (pg_cron, pgmq), vector/semantic search (pgvector), and restoring dumps (pg_restore) or importing data. Also load it when diagnosing slow queries, high CPU, timeouts, EXPLAIN plans, connection exhaustion, locking, bloat, or rows visible to the wrong user or tenant. This is not just a performance guide — schema, migration, security, and SQL authoring tasks need these rules too, even for a one-column change or a single query.",
+   "area": "Database",
+   "stacks": [
+    "supabase",
+    "postgres"
+   ],
+   "suggested": true,
+   "source": "supabase/agent-skills",
+   "path": "skills/supabase-postgres-best-practices",
+   "files": {
+    "CHANGELOG.md": "751ad110037c85d400018c9894716a04fa46357ff55c22b1169b280752e19e88",
+    "SKILL.md": "ad65e776f45e761bafc609d3f506c77c1032225aa65e0c4c02f241b8071e5855",
+    "references/_contributing.md": "191e039e7d94764e6073410b513b559f9a594e0fdf0252a30c2a2986df2ab3bc",
+    "references/_sections.md": "c9e992612b422c7122de0b7542ebc2450db283edaab08cfe86c6d657fcccccd5",
+    "references/_template.md": "6299954250f212caabe339d752c3e5313a8e07d1a182a4e4b425baee91df1bd2",
+    "references/advanced-full-text-search.md": "40c2606bbb4c4dce31308f201b24cc7f58c7df05b1d9c6856fe2b888d3b7cf28",
+    "references/advanced-jsonb-indexing.md": "24cacf6a8bc35901dd566d24502ce8e57f810a5c196b897e61d52726e521d106",
+    "references/conn-idle-timeout.md": "630588902c00fcec59a5988cc5d042f76dcf2c923a535abfd8c47dca205eaed5",
+    "references/conn-limits.md": "11b2a67a7c7679cbbc5d807bbb17e69c98484a581d0c8b929c03408f412b81b2",
+    "references/conn-pooling.md": "88cf086bf98ba865d2e9d0579974e1366b14157619d6a93e7da77be91084e4a5",
+    "references/conn-prepared-statements.md": "174e9332fe3dda5c99b2b00159fb1915ae36c00bab3a7882c14e73e4344e946e",
+    "references/data-batch-inserts.md": "531933b82d6a622d0fae29e0ea80be6fe5d78655adf2804c271ea84a1930de37",
+    "references/data-n-plus-one.md": "21a44905e5b16a42741892ec34bb1bfef124d049b140a76934a9acd0f46f5fc2",
+    "references/data-pagination.md": "73c9fa10a3d439bedea0e11b640bd25bf30dd50f0d9006cf85baf7c3151543fa",
+    "references/data-upsert.md": "2612af83b20a2701dde30ef1f8d7efd26b7e9eef84717226b8f038a2d2150ff7",
+    "references/lock-advisory.md": "c88d259dbf81c3771438f59a165f7eab8acd09999dd370bdf807521c73f35aab",
+    "references/lock-deadlock-prevention.md": "09aee46f51d7178c8e55fe056cd5a94a64ba2c122fe418e6900cd99f297b2347",
+    "references/lock-short-transactions.md": "5aa7f61095916986d39644b446cdbcd2bacca7ef698a3bb50b3f82dd60207602",
+    "references/lock-skip-locked.md": "6c45077f430f29cd9cd8f448c94d578e827e7bd023fcdaf717a756acb116fa4b",
+    "references/monitor-explain-analyze.md": "4cb67ffbf8e57f2e5b380b0beb4242528b513723ce314a2c2ffcf083bd4203d7",
+    "references/monitor-pg-stat-statements.md": "89dca99d4e894fcbdcac136be7ad9fbc03d1342904f065c1b198dc9cf495f098",
+    "references/monitor-vacuum-analyze.md": "2892272011710eb49b3f185ec12f15ce9ce4c365792c672f6e2a9c90da426a1a",
+    "references/query-composite-indexes.md": "73e42424e671f0266e74fdb220db3196790f69fb43e2b19c7b9483eb4971b554",
+    "references/query-covering-indexes.md": "daf2a7f0477fb7357b62b5fb5b185b1995a77a186347e45cb780e25e7a7589b6",
+    "references/query-index-types.md": "472a74f22c2df203bd0154999b3a5a0187cca2ab3d9a3978e305bb7c32f1a282",
+    "references/query-missing-indexes.md": "91ad8b0ff4365704b4830a7f077c6f140f7140fd5d3ce5cd0b92b160cf9e25f1",
+    "references/query-partial-indexes.md": "6448982bc8558c6555284958edc331b29239c6a0130e6b4501dd6d4da607a6dd",
+    "references/schema-constraints.md": "90e8efda3e9e81095e642911ad4aae2809d160f29414338fa997253238f510f8",
+    "references/schema-data-types.md": "e01b58c14c7f3f65d8ead580b9a4fcf70b83baaab0f9a5f83c569c9fd113e8c8",
+    "references/schema-foreign-key-indexes.md": "7587713d12a65a212365459b3d39e4717d8a79e4073b10bd62f1054d8192c0dd",
+    "references/schema-lowercase-identifiers.md": "4bc80f70865f2390872591f326c8a6be6456a0aeb5a7e5a2475d7cd9d43059ab",
+    "references/schema-partitioning.md": "541e13fbeaf4bb1485c9059d4c9417dbdb766cf16f4237cd63a04ada7ec45b90",
+    "references/schema-primary-keys.md": "3c8beabef82066f9a0838b926da0885117fd2d9a263aaf84cb5ca9e5f0d400e9",
+    "references/security-privileges.md": "095909274a4fb43df785d7144cf674eeb40284d2d45628f14af4108737b93663",
+    "references/security-rls-basics.md": "e04dd1a3a382aafdaaa73fe9f7976352acdde6e90c2a2470d281b94d4f44b096",
+    "references/security-rls-performance.md": "2e1faeca7d5746e246b1c78f9492fe2a9cfa41c4d7fa1e23c402d58fa18ea014"
+   }
+  },
+  {
+   "id": "firebase-basics",
+   "description": "Provides foundational Firebase CLI setup, CLI installation, version checks (`firebase-tools@latest --version`), CLI login (including --no-localhost), project creation, project selection (`firebase use`), and app config file downloads (`google-services.json`, `GoogleService-Info.plist`). Use ONLY for CLI login, project creation/switching, or downloading app config files. Don't use for Firebase Hosting deploy, Firestore, Auth, App Hosting, Data Connect, Crashlytics, or Remote Config.",
+   "area": "Firebase",
+   "stacks": [
+    "firebase"
+   ],
+   "suggested": true,
+   "source": "firebase/agent-skills",
+   "path": "skills/firebase-basics",
+   "files": {
+    "SKILL.md": "32384fc3ff62a63a6feef692c3ba657db66c37af37f1f72dd4dbc20f33510d59",
+    "references/android_setup.md": "331879aeaa8190282955e651b58b03166d70e3813e734a06b8a38e2701c067c2",
+    "references/firebase-cli-guide.md": "8e941459049a4dc6352bf9d36e25a6c9c1ddb67a73ed5050fb9ed0cf47781578",
+    "references/firebase-service-init.md": "fdcab600ae7f7e3219992377cf0f57c4964762c0067b6d85458e4866beb42ebf",
+    "references/flutter_setup.md": "f0a61024be215cfcd1a8eecb8c3cc121119801250df694ea19747426b0e82766",
+    "references/ios_setup.md": "5ea95a6a5e0dc41f2531517ab03459f4fff2353269a13d75302062ab25480d6e",
+    "references/local-env-setup.md": "70b5f97a3cd3695279c3b2b87628d21fd056f4f273a702024f3a96dacc23f5e2",
+    "references/refresh/android_studio.md": "5ebd9863f1ce2e589c1d7da223e0fc1516b45c5400c6db6630875ebe2e7750bb",
+    "references/refresh/antigravity.md": "950112e4c005e687b97624e8de059d793836c8b598ce31231cdbe07812d8fcaa",
+    "references/refresh/claude.md": "b68ca998270fea887cb7a812fc1913477148c5523a4ab60a6d3bbf6684d151e2",
+    "references/refresh/gemini-cli.md": "c62e5b0d2c82031f0699a5ac5968c06d133278ba2d73bfc30661c69fc1ee30f3",
+    "references/refresh/other-agents.md": "cecf376199694cf5bd8a14875e70a06d4f47da9a8aa4c1bf62da4b43e7b2fda9",
+    "references/setup/android_studio.md": "ceebf53af3c7d66918a94478fcfb594c66da689841a13ba9574604f24e5c21c6",
+    "references/setup/antigravity.md": "09bc7ef70475a0d4e5ac45302175dd3c6a83d37a01bb8025a19155a14894c2e0",
+    "references/setup/claude_code.md": "3558eaaa82b62d3dbf0892a156724f269308e01f1c76c2256623a431c658a9a3",
+    "references/setup/cursor.md": "4a5432be276bd534f1b20385029d93ac5c207f36e429e304dfe6ae061252dc4e",
+    "references/setup/gemini_cli.md": "736d0689c23e4aff1c0de3286c9e0f99af0a0e7e3587ecadd9415b779c59efa9",
+    "references/setup/github_copilot.md": "65cc9421a3dd8706f84742bfb763fd097b6e825e6e9b30140c5d4cf0df599b99",
+    "references/setup/other_agents.md": "7efba30dffd81acb2d63490c26f1001aea57485bf9a231e7688bc9e8da27d657",
+    "references/web_setup.md": "a9cf84d4226f1e5864607d8019b21b5128c24620e01513fe802bbbb50e5ca026"
+   }
+  },
+  {
+   "id": "firebase-auth-basics",
+   "description": "Guide for setting up and using Firebase Authentication. Use this skill when the user's app requires user sign-in, user management, or secure data access using auth rules.",
+   "area": "Firebase",
+   "stacks": [
+    "firebase"
+   ],
+   "source": "firebase/agent-skills",
+   "path": "skills/firebase-auth-basics",
+   "files": {
+    "SKILL.md": "0b695aaa1f989367cb9088af916ad86d51a3087bf2733c6fb154123ab0646cd0",
+    "references/client_sdk_android.md": "90c13892ff7a11c09aa5bfd00e9466b5bf586e629c9bd278f9a4bf46faef7869",
+    "references/client_sdk_web.md": "273387f012d9c3e7e30f401eb41240972b15043e6810c9c0e1641cf6e8f8ddcc",
+    "references/flutter_setup.md": "7a99d1239cab551d97888640acb0868fd8993dfaadc49ba2af9f5e68e4e7494c",
+    "references/ios_setup.md": "440e3788b85de59ef7274d7d5d19b2ea42431a07bc7fd54069b15e451cdce647",
+    "references/security_rules.md": "a38d5d663169902035f5407f3efee20bc9a7087efce0a601f6f57cd5580d526f"
+   },
+   "companions": [
+    "firebase-basics"
+   ]
+  },
+  {
+   "id": "firebase-firestore",
+   "description": "Sets up, manages, queries, and configures Cloud Firestore databases (Standard/Enterprise edition), including data modeling, security rules, indexes, and SDK integrations (Web, Admin, Python, iOS, Android, Flutter). Use when adding or migrating app databases, creating/listing Firestore databases, defining data models/indexes, writing SDK queries, or integrating Firestore SDKs. For authoring or modifying Firestore Security Rules (firestore.rules), delegate to the firestore-rules-author subagent if subagent delegation is available, or use firestore-rules-creation otherwise. Don't use for Data Connect, BigQuery, or standalone Hosting, Auth, Storage/GCS, Crashlytics, or Functions tasks.",
+   "area": "Firebase",
+   "stacks": [
+    "firebase"
+   ],
+   "source": "firebase/agent-skills",
+   "path": "skills/firebase-firestore",
+   "files": {
+    "SKILL.md": "2ecba94c2ac719bd4f4a28ff0b48274ccc52f5f57b81100f03ce23c07a909715",
+    "references/enterprise/android_sdk_usage.md": "994585d99c147bced2c413a33579d09667c652dbe8a9b02d1ea91a6dfb31dca7",
+    "references/enterprise/data_model.md": "3703a4a5671395d564cfa55b2127fdcdd05ba9c2d45d2e259beeeed5b9e5bb94",
+    "references/enterprise/flutter_setup.md": "56915ee88796b65656e5dbbf2fce433615231b4705d07e41ebc998e19eef5e8d",
+    "references/enterprise/indexes.md": "3de922b4c18a32a78f223367bb8da655272ab5012c0cb0e26363b2d460f0ba92",
+    "references/enterprise/ios_setup.md": "9e6fc564e0e716aebf451845b1fe5bd64a7ad5348c9d1173c2290c0391268247",
+    "references/enterprise/provisioning.md": "5f7554a797412fbc1f819aace51b5966c99253d63f608bcc4ddd910281a6fad5",
+    "references/enterprise/python_sdk_usage.md": "cecb1efc10f2da5e603d15a36ee473e91f264d0efb68f94363063555a4376b0a",
+    "references/enterprise/web_sdk_usage.md": "196737ae456c907e7a315b259406fe424fe0e75c0d8508bfa0f5ff5da2578341",
+    "references/standard/android_sdk_usage.md": "4245b24574f5335a3b2e542388bb24bc8567353ef561381746b5998f36fbed90",
+    "references/standard/flutter_setup.md": "cd990f1cb760d5b3b5cc5f627da478b4b7bbf0fd9011d126b9c70b3626dde50d",
+    "references/standard/indexes.md": "6581183f1b4d2cadef81a600e192b346983c9a4bbc8ef3b806531907136025db",
+    "references/standard/ios_setup.md": "0e327d20a725bfe2dc151b08182540b1f4b208e0119b44b85f680085d628a071",
+    "references/standard/provisioning.md": "b953078ffeb93cc5a82aa8f1f95c49aab026e6d1dede9a25bc229a5110fc77cf",
+    "references/standard/web_sdk_usage.md": "1cf1a78158a8be6e02bbf43d8f33bb4b15d88803924ba88e624e762f5e57e15a"
+   }
+  },
+  {
+   "id": "firebase-security-rules-auditor",
+   "description": "Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypasses, create vs update inconsistencies, resource exhaustion, type safety, size limits, and hasOnly ownership checks. Use when auditing/reviewing rules, running red-team rule assessments, or scoring against auditor checklists. Don't use for Firebase CLI (login, deploy), Auth, Crashlytics, Remote Config, or database queries.",
+   "area": "Firebase",
+   "stacks": [
+    "firebase"
+   ],
+   "suggested": true,
+   "source": "firebase/agent-skills",
+   "path": "skills/firebase-security-rules-auditor",
+   "reviewed": {
+    "date": "2026-12-27",
+    "by": "Claude (AI), full read"
+   },
+   "files": {
+    "SKILL.md": "9cb0565e1878287e82b3e8a3a660087969a7278897b8bc69adce65d07990c93f"
+   }
+  },
+  {
+   "id": "android-cli",
+   "description": "Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool for Android development and helps you create new Android projects, install APKs onto devices and emulators and launch and run apps on them, manage and interact with Android virtual devices (including screenshots and UI inspection), manage Android SDK components, inspect built artifacts (APK, AAB, JAR, AAR) for build and optimization details, render Compose previews, look up official Android documentation, and discover and install official Android skills.",
+   "area": "Android",
+   "stacks": [
+    "android"
+   ],
+   "suggested": true,
+   "source": "android/skills",
+   "path": "devtools/android-cli",
+   "files": {
+    "SKILL.md": "dcfbfe2b95ac8151cd3e13ceb9bbd97d1893e13e92be4148fd5ca47a9408f7de"
+   }
+  },
+  {
+   "id": "play-policy-insights",
+   "description": "Automated auditor designed to verify Android applications against Google Play Policy domains. It cross-references static code analysis with Play Store declarations to generate deterministic compliance reports, identifying undeclared data collection, architectural risks, and missing disclosures across Permissions and APIs Hygiene, User Account and Identity, and Data Safety and Privacy domains.",
+   "area": "Android",
+   "stacks": [
+    "android"
+   ],
+   "source": "android/skills",
+   "path": "play/play-policy-insights",
+   "files": {
+    "SKILL.md": "c309ffdc3b44c6b513b15c812d7d29557b7f8f4ea4d9bd8c27be671ba948c8a9",
+    "resources/common_mandates.md": "30623c7d55e54f2126fc0ed1b44356129af92121dce27f58f205e4079cd735f7",
+    "resources/compliance_report_template.md": "fedf8de0653f5887c2bfb0b6952c5fb8591b2fbfdae8a6c24c152707a79d3d2a",
+    "resources/critic.md": "1152e64b2e3ab93964ba7ec7e9f20b59ce953b8560fadfd6dab7c2ecc1e0fd01",
+    "resources/goal_data_safety.md": "385e67139e20276b1ecb75bd7703f55068aec324f0371adcde5a7ef0eb530b27",
+    "resources/goal_permissions_and_apis.md": "74b52c77a6643cc9c755fbc1e36900d30a7a5457b46f27c78d38444cf6c57383",
+    "resources/goal_user_account.md": "2f2fea579e4311587fa90c85bd26662fc0a43ecc105e7487b507fd8928463dc1",
+    "resources/policies.json": "acb66e054c7cad6f0c9b230573fe16a28dd8d168d0499a105fcaf3f80c95f5fa",
+    "resources/scanner_config.json": "05ab96810e728f288b50c1ddb54a74200c62cc34e1136e6c8737de92833df1e6",
+    "scripts/generate_report.py": "66a3536cf206ab883307c9410ff2154798f1f207b366d6b3ea562b60223c33c7",
+    "scripts/orchestrator.py": "a7efe23cc41c2e15fbf175d05edbad249c51d1675c55f7d20733a201496b85af",
+    "scripts/play_store_scraper.py": "1a7cfce2b04659ec5d003ccaebf2dc6b57b9280fadb287e31dc7cf50fbea92eb",
+    "scripts/scanner.py": "48b2f3058558501c35a8257288811c3f37f5420fb0a0fc38bee5a6c9e78ed50b",
+    "scripts/template_engine.py": "766140144502ff1f3f84749df2fc93f634da0b9aa3160054eae8f5f922f5e467"
+   }
+  },
+  {
+   "id": "r8-analyzer",
+   "description": "Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use this skill when developers want to optimize their Android app's size, remove redundant or overly broad keep rules, or troubleshoot ProGuard configurations. Don't use for general Gradle build errors, Compose UI performance, or runtime CPU profiling.",
+   "area": "Android",
+   "stacks": [
+    "android"
+   ],
+   "source": "android/skills",
+   "path": "performance/r8-analyzer",
+   "files": {
+    "SKILL.md": "fc02e4df574c50eb1063d560e714a5114a01ab3a9d3399464ea157dec81323e4",
+    "references/android/topic/performance/app-optimization/enable-app-optimization.md": "9c64e74309e9960b02d368aa1399f06811ecfb5a7229d0b49f6ca18f080e3dd3",
+    "references/configuration.md": "90d05c3cdda35defa086151716724cfa8fa45654d8070d0a2fff762585bcdcb0",
+    "references/full-build-config-analyzer.md": "4d9f23e0e8ea9d51f2159dc75f794c5ce541041edbe142bbd48a3e2260cf8a99",
+    "references/inspect-rules.md": "3b3b90318e757b6b5a75c1b48c4bb492fbe6e0d878aed03d48191ee5bd77c0fd",
+    "references/report-format.md": "1ff122ddec931bc7079c2059c2807b831e3655de71cc0f4aa83431110d96e607",
+    "scripts/analyze.py": "334e8970380f24c18711b37ebe3d9ce85712b5c4f6137eab0d401694077e5038",
+    "scripts/keep_radius_pb2.py": "37f0f038d7870c71b8d3cdd5b9b9361d79bde265e2754e3ffd511f53107a2e1a"
+   }
+  },
+  {
+   "id": "android-permissions-security",
+   "description": "Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManifest.xml, defining custom permissions, securing Services, Receivers, and Providers, verifying caller signatures and UID using Binder, or implementing runtime permission flows.",
+   "area": "Android",
+   "stacks": [
+    "android"
+   ],
+   "suggested": true,
+   "source": "android/skills",
+   "path": "security/android-permissions-security",
+   "files": {
+    "SKILL.md": "6fd49243c4d64b719761a9f9c3e43a0a9abb39e7ed2fd5e3e14599a5dc907d82",
+    "references/android/guide/topics/manifest/permission-element.md": "101717cd0a145307e7d1bfcb345c685db77cb5047452780d21cf839366d26c53",
+    "references/android/guide/topics/permissions/overview.md": "95e34ec29d120e352814c905f574175ceb30f1ffe062e7ea8eddb36852b9419a",
+    "references/android/privacy-and-security/risks/sender-of-pending-intents.md": "74adeb0c724b5c43a45de8953698707a8034a81238bb1c91d27684e1f262f2bb",
+    "references/android/training/data-storage/shared/photo-picker/index.md": "ac04f4bb3ecb145f6e393397c250dbd6e8bb211044d153596d660b8c1c15ce3f",
+    "references/android/training/permissions/requesting.md": "8e6d1dae3902dd9cf4113f9d87c0cfd8c7f0a38ee541353faf88cb15c50edb97"
+   }
+  },
+  {
+   "id": "google-mobile-ads-rewarded",
+   "description": "Provides instructions for implementing, integrating, or configuring Google Mobile Ads (GMA) SDK rewarded ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up rewarded ads. Don't use for \"rewarded interstitial\" ads.",
+   "area": "Android",
+   "stacks": [
+    "android"
+   ],
+   "source": "google/skills",
+   "path": "skills/ads/google-mobile-ads-rewarded",
+   "files": {
+    "SKILL.md": "50a78e9fca41a7f808191239f646a57ab37463ba5c306007baf9ee06dd7e2319",
+    "references/android-rewarded.md": "d84c1e7f281e17ecf3379d69d1b92993cdb1b6326168f759ae2953c3d556c381",
+    "references/ios-rewarded.md": "314e3acf13505d0b7fa9549782956538050fbbc5940e0e5771556374b6da1848",
+    "references/unity-rewarded.md": "789b200957d27e560d033b1c159b6f7bae474490c364b68684ce95b8ec1498dc"
+   }
+  },
+  {
+   "id": "sign-in-with-google-web",
+   "description": "Implement, configure, and secure Sign In With Google (SiwG) using Google Identity Services (GIS / `https://accounts.google.com/gsi/client`) across web architectures. Use when creating Google sign-in buttons, implementing Google One Tap with FedCM, integrating GIS in React/Next.js/Angular/HTML, verifying ID tokens on backend runtimes (Python/Node.js/Go/Java), enforcing Google Workspace domain restrictions (`hd`), securing client-side ID tokens via WebCrypto nonces or encrypted IndexedDB, embedding in cross-origin iframes via the Intermediate Iframe API (`https://accounts.google.com/gsi/intermediate`), configuring Content Security Policy (CSP), COOP, and Permissions Policy (`identity-credentials-get`) headers, or handling sign-out and revocation. Don't use for legacy Google Sign-In (`gapi.auth2`), Google Cloud IAM service accounts, or Android/iOS native Credential Manager.",
+   "area": "Web",
+   "stacks": [
+    "web"
+   ],
+   "source": "google/skills",
+   "path": "skills/identity/sign-in-with-google-web",
+   "files": {
+    "SKILL.md": "94d356ec83b1f94ef0292d38b8d78a2da7cde24040fd8f8dcbb5b72ca80664db",
+    "references/bff_fastapi_verification.md": "9693b36c787167aeaf21f0190a5d529f140144ddb481256c018d8f4f323d605e",
+    "references/in_memory_spa_nonce.md": "39f312f718ae47b1d84ec9d613ebda6f92070efc0f02ade7dbcc8f15edce819c",
+    "references/intermediate_iframe.md": "a78a4335bfd605b6933fc03fdb275bb5645ec46309933da3a9b88bc947903e29",
+    "references/offline_pwa_encryption.md": "6fa6b4ac00dfe1c12cd9133b58cdecfd60fc7193c7506de52e726e33d5e98825",
+    "references/tmb_login_uri_redirect.md": "f0fb25ed20433250e164b1bf137ffceb7c05c24f1674f38626fce1124dfaa02b"
+   }
+  },
+  {
+   "id": "terraform-style-guide",
+   "description": "Generate Terraform HCL code following HashiCorp's official style conventions and best practices. Use when writing, reviewing, or generating Terraform configurations.",
+   "area": "Infrastructure",
+   "stacks": [
+    "terraform"
+   ],
+   "suggested": true,
+   "source": "hashicorp/agent-skills",
+   "path": "plugins/terraform/skills/terraform-style-guide",
+   "reviewed": {
+    "date": "2026-12-27",
+    "by": "Claude (AI), full read"
+   },
+   "files": {
+    "SECURITY.md": "3dc8ffa10139e9772c5c102fee6377f66f5167bd043a7c43e6e5df682dc75f92",
+    "SKILL.md": "3a5c2e06a1daa07600d03f48328d1479284e7a9d59d66b2663693ca972080e22"
+   }
+  },
+  {
+   "id": "terraform-test",
+   "description": "Comprehensive guide for writing and running Terraform tests. Use when creating test files (.tftest.hcl), writing test scenarios with run blocks, validating infrastructure behavior with assertions, mocking providers and data sources, testing module outputs and resource configurations, or troubleshooting Terraform test syntax and execution.",
+   "area": "Infrastructure",
+   "stacks": [
+    "terraform"
+   ],
+   "suggested": true,
+   "source": "hashicorp/agent-skills",
+   "path": "plugins/terraform/skills/terraform-test",
+   "files": {
+    "SKILL.md": "bba613c50727af9a8e47e690b0e16a4093f0239afec495016e016b5152c9a598",
+    "references/CI_CD.md": "88fdffa4d3b8f361c570cb7c0df90a44380c70eb4471b3e27d552f32820179c8",
+    "references/EXAMPLES.md": "e57ef65b6c6545e00f7dc6106c71d44d29e819923ea8e0040efb38fbfbc60f50",
+    "references/MOCK_PROVIDERS.md": "788a9fcb988df8a207c1251fd971a11d1cd59b6b8e4023907b00a0fee976c001"
+   }
+  },
+  {
+   "id": "stripe-best-practices",
+   "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions versus PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, tax and registrations (Stripe Tax, automatic_tax, product tax codes), Treasury financial accounts, integration options (Checkout, Payment Element), migrating from deprecated Stripe APIs, and security best practices (API key management, API key permissions, webhooks, OAuth). Use when planning, building, modifying, testing, or reviewing any Stripe integration, including choosing a development environment, incorporating a C-Corp or LLC company in Delaware, accepting payments, building marketplaces, integrating Stripe, processing payments, setting up subscriptions, collecting sales tax, VAT, or GST, creating connected accounts, or implementing secure key handling.",
+   "area": "Payments",
+   "stacks": [
+    "stripe"
+   ],
+   "suggested": true,
+   "source": "stripe/ai",
+   "path": "skills/stripe-best-practices",
+   "files": {
+    "SKILL.md": "0b73cc40793e150c6500b79a5f531eff47222d6710f512a1cc2827624d6b59f1",
+    "references/atlas.md": "eea5aeb9c7e958dfd54241bc36aa316974592cffe915362fe811459b9e745722",
+    "references/billing.md": "f70be3bd4b29cce746d8cfcb037d722efd7ba29f6513f28979da6316766ad7e9",
+    "references/connect.md": "05b081c1272091e21aec92c1c7d09ac904d9b691e4a2210cab2a3b039ed4a6d6",
+    "references/payments.md": "5797b68695e6a542b17f92efd086dda970d64336ad910100c811e8415ef21586",
+    "references/security.md": "c460390214fa8288829b57bafec4460d96c1f6cbe4357b9b4345e796086e4e02",
+    "references/tax.md": "79bf48e86b57f19b591792296a9d76384839b4b193768d5787b1a4a3ece9b1ac",
+    "references/treasury.md": "ccd38ef29a654b2c59bde4d56e5537af6a89f10a7297ed0b87c3b9e9f2bb8ffa"
+   }
+  }
+ ]
+}

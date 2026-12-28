@@ -1,0 +1,93 @@
+name: Nightly Build
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  nightly:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+
+      - name: Check for recent commits (skip idle scheduled runs)
+        id: changes
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          RECENT=$(git log -1 --since="24 hours ago" --format=%H)
+          if [[ -n "${RECENT}" ]]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Node.js
+        if: steps.changes.outputs.should_run == 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Run test suite and repo validation gates
+        if: steps.changes.outputs.should_run == 'true'
+        run: |
+          npm test
+          npm run check:repo
+
+      - name: Compute AA.WW.0-nightly.YYYYMMDD version
+        if: steps.changes.outputs.should_run == 'true'
+        id: ver
+        run: |
+          YY=$(date -u +%g)
+          WW=$(date -u +%-V)
+          STAMP=$(date -u +%Y%m%d)
+          NIGHTLY_VER="${YY}.${WW}.0-nightly.${STAMP}"
+          echo "version=${NIGHTLY_VER}" >> "$GITHUB_OUTPUT"
+          npm version "${NIGHTLY_VER}" --no-git-tag-version
+
+      - name: Build portable nightly archives and checksums
+        if: steps.changes.outputs.should_run == 'true'
+        run: |
+          VERSION="${{ steps.ver.outputs.version }}"
+          STAGE="sped-portable-${VERSION}"
+          mkdir -p "release-artifacts/${STAGE}"
+          cp -R bin src core skills templates originals catalog docs assets package.json LICENSE README.md CONTRIBUTING.md SECURITY.md "release-artifacts/${STAGE}/"
+          (cd release-artifacts && tar -czf "sped-portable-${VERSION}.tar.gz" "${STAGE}")
+          (cd release-artifacts && zip -rq "sped-portable-${VERSION}.zip" "${STAGE}")
+          (cd release-artifacts && sha256sum "sped-portable-${VERSION}.tar.gz" "sped-portable-${VERSION}.zip" > SHA256SUMS.txt)
+
+      - name: Update rolling GitHub Nightly prerelease
+        if: steps.changes.outputs.should_run == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION="${{ steps.ver.outputs.version }}"
+          gh release delete nightly --yes || true
+          git push origin :refs/tags/nightly || true
+          gh release create nightly \
+            "release-artifacts/sped-portable-${VERSION}.tar.gz" \
+            "release-artifacts/sped-portable-${VERSION}.zip" \
+            "release-artifacts/SHA256SUMS.txt" \
+            --title "SPED Nightly (${VERSION})" \
+            --notes "Automated nightly build from \`main\` commit \`${GITHUB_SHA::7}\`." \
+            --prerelease \
+            --target "${GITHUB_SHA}"
+
+      - name: Publish nightly to npm (opt-in)
+        if: steps.changes.outputs.should_run == 'true' && vars.ENABLE_NPM_PUBLISH == 'true'
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --provenance --access public --tag nightly
+

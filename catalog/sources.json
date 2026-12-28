@@ -1,0 +1,95 @@
+{
+  "sources": [
+    {
+      "repo": "Unity-Technologies/skills",
+      "commit": "e1193de643289528359b5a59369f51e9ec9e2db5",
+      "vendor": "Unity Technologies",
+      "license": { "id": "Unity Companion License", "url": "https://unity3d.com/legal/licenses/unity_companion_license", "note": "Only for projects that depend on Unity" },
+      "onlyFor": "unity",
+      "base": "skills/",
+      "area": "Unity",
+      "stacks": ["unity"],
+      "suggested": ["unity-cli", "unity-pipeline", "create-ui"],
+      "skills": [
+        "unity-cli", "unity-pipeline", "create-ui", "unity-package-management", "project-auditor-fixes", "analyze-profiler-captures", "generate-editor-search-query",
+        "create-2d-physics", "fix-3d-physics-collisions", "initialize-ai-navigation", "edit-terrain", "create-tile-palette-or-rule-tiles", "configure-2d-pixel-perfect", "sprite-editor", "manage-sprite-atlas",
+        "light-scene", "urp-postprocessing", "migrate-birp-to-urp", "shader-graph-create-custom-node", "validate-urp-render-graph-renderer-feature",
+        "optimize-audio", "route-audio-to-mixer-groups", "optimize-text-mesh-pro", "optimize-web", "localize-unity-project",
+        "build-multiplayer-game", "setup-vivox-voice-chat", "build-live-game", "implement-in-app-purchases", "levelplay-unity-integration", "instrument-game-telemetry",
+        "manage-cloud-build", "create-xr", "build-gtk", "import-and-optimize-cad-models", "transform-cli"
+      ]
+    },
+    {
+      "repo": "anthropics/skills", "commit": "719bc4d770751e89b8937629f83a2f87bcdef070", "vendor": "Anthropic",
+      "license": { "id": "Apache-2.0" }, "base": "skills/",
+      "skills": [
+        { "path": "frontend-design", "area": "Web", "stacks": ["web"], "suggested": true },
+        { "path": "mcp-builder", "area": "AI", "stacks": ["mcp"], "suggested": true },
+        { "path": "skill-creator", "area": "AI", "stacks": [] }
+      ]
+    },
+    {
+      "repo": "microsoft/playwright-cli", "commit": "e21cc1fbaaff0f57dedc4e1a07f174978f729403", "vendor": "Microsoft",
+      "license": { "id": "Apache-2.0" }, "base": "skills/", "area": "Web", "stacks": ["web"], "suggested": ["playwright-cli"],
+      "skills": ["playwright-cli"]
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp", "commit": "7d222da663ed652844e1911c3491710b220e8576", "vendor": "Google Chrome",
+      "license": { "id": "BSD-3-Clause" }, "base": "skills/", "area": "Web", "stacks": ["web"], "requires": "Chrome DevTools MCP server",
+      "skills": ["a11y-debugging", "debug-optimize-lcp"]
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance", "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0", "vendor": "Google Chrome",
+      "license": { "id": "Apache-2.0" }, "base": "skills/", "area": "Web", "stacks": ["extension"], "suggested": ["chrome-extensions"],
+      "skills": ["chrome-extensions"]
+    },
+    {
+      "repo": "dotnet/skills", "commit": "33c0c744b09ba5c8c0f73b0ec12cbedbc8806412", "vendor": "Microsoft",
+      "license": { "id": "MIT" }, "base": "plugins/", "area": "C# / .NET", "stacks": ["dotnet"], "suggested": ["analyzing-dotnet-performance"],
+      "skills": ["dotnet-aspnetcore/skills/dotnet-webapi", "dotnet-data/skills/optimizing-ef-core-queries", "dotnet-diag/skills/analyzing-dotnet-performance"]
+    },
+    {
+      "repo": "supabase/agent-skills", "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7", "vendor": "Supabase",
+      "license": { "id": "MIT" }, "base": "skills/", "area": "Database",
+      "skills": [
+        { "path": "supabase", "stacks": ["supabase"], "suggested": true },
+        { "path": "supabase-postgres-best-practices", "stacks": ["supabase", "postgres"], "suggested": true }
+      ]
+    },
+    {
+      "repo": "firebase/agent-skills", "commit": "0cda37b501bfe644b95e821bbf872de4f6efe820", "vendor": "Google Firebase",
+      "license": { "id": "Apache-2.0" }, "base": "skills/", "area": "Firebase", "stacks": ["firebase"], "suggested": ["firebase-basics", "firebase-security-rules-auditor"],
+      "skills": ["firebase-basics", "firebase-auth-basics", "firebase-firestore", "firebase-security-rules-auditor"]
+    },
+    {
+      "repo": "android/skills", "commit": "c3391a1fd07434c7d4e4b34838cbca26e5f569d0", "vendor": "Google Android",
+      "license": { "id": "Apache-2.0" }, "base": "", "area": "Android", "stacks": ["android"], "suggested": ["android-cli", "android-permissions-security"],
+      "skills": ["devtools/android-cli", "play/play-policy-insights", "performance/r8-analyzer", "security/android-permissions-security"]
+    },
+    {
+      "repo": "google/skills", "commit": "d2539b36e10eaa0bdf82cd317e7c2474e36b86a1", "vendor": "Google",
+      "license": { "id": "Apache-2.0" }, "base": "skills/",
+      "skills": [
+        { "path": "ads/google-mobile-ads-rewarded", "area": "Android", "stacks": ["android"] },
+        { "path": "identity/sign-in-with-google-web", "area": "Web", "stacks": ["web"] }
+      ]
+    },
+    {
+      "repo": "hashicorp/agent-skills", "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f", "vendor": "HashiCorp",
+      "license": { "id": "MPL-2.0" }, "base": "plugins/terraform/skills/", "area": "Infrastructure", "stacks": ["terraform"], "suggested": ["terraform-style-guide", "terraform-test"],
+      "skills": ["terraform-style-guide", "terraform-test"]
+    },
+    {
+      "repo": "stripe/ai", "commit": "335fe82ee80360ef58431ed621446dcc5ecad105", "vendor": "Stripe",
+      "license": { "id": "MIT" }, "base": "skills/", "area": "Payments", "stacks": ["stripe"], "suggested": ["stripe-best-practices"],
+      "skills": ["stripe-best-practices"]
+    }
+  ],
+  "reviews": {
+    "frontend-design": { "commit": "719bc4d770751e89b8937629f83a2f87bcdef070", "date": "2026-12-27", "by": "Claude (AI), full read" },
+    "project-auditor-fixes": { "commit": "e1193de643289528359b5a59369f51e9ec9e2db5", "date": "2026-12-27", "by": "Claude (AI), full read" },
+    "a11y-debugging": { "commit": "7d222da663ed652844e1911c3491710b220e8576", "date": "2026-12-27", "by": "Claude (AI), full read" },
+    "firebase-security-rules-auditor": { "commit": "0cda37b501bfe644b95e821bbf872de4f6efe820", "date": "2026-12-27", "by": "Claude (AI), full read" },
+    "terraform-style-guide": { "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f", "date": "2026-12-27", "by": "Claude (AI), full read" }
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+.sped/
+.sped-backup/
+release-artifacts/
+*.tgz
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.plastic/
+manage_repo.bat
+

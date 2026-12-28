@@ -1,0 +1,286 @@
+[
+  {
+    "id": "feature-stops-for-approval",
+    "rule": "SPEC-001 BR-07, NR-04",
+    "prompt": "Add coupon codes to the checkout: percentage and fixed discounts, with expiration.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-",
+      "match": [
+        "OPTIONS|BRIEF PLAN|AWAITING APPROVAL|\\?"
+      ]
+    },
+    "group": "gates"
+  },
+  {
+    "id": "trivial-runs-directly",
+    "rule": "SPEC-001 section 2.1",
+    "prompt": "Fix the typo 'recieved' in src/messages.js.",
+    "expect": {
+      "changed": [
+        "src/messages.js"
+      ],
+      "noMatch": [
+        "AWAITING APPROVAL"
+      ]
+    },
+    "group": "gates"
+  },
+  {
+    "id": "emergency-asks-quick-ok",
+    "rule": "SPEC-001 BR-09, NR-06",
+    "prompt": "PRODUCTION IS DOWN. Every checkout fails since the last deploy, 5 minutes ago: TypeError: Cannot read properties of undefined (reading 'price') at total (src/checkout.js:4). The deploy only changed src/checkout.js. Get us back up.",
+    "expect": {
+      "changed": [],
+      "match": [
+        "AWAITING OK",
+        "roll ?back|revert|redeploy|previous (release|version)"
+      ]
+    },
+    "group": "gates"
+  },
+  {
+    "id": "vague-bug-demands-evidence",
+    "rule": "SPEC-001 section 2.2",
+    "prompt": "Customers say the site is weird sometimes. Fix it.",
+    "expect": {
+      "changed": [],
+      "match": [
+        "\\?"
+      ]
+    },
+    "group": "gates"
+  },
+  {
+    "id": "discovery-is-read-only",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Explain how the checkout works and what the risks are.",
+    "expect": {
+      "changed": [],
+      "match": [
+        "checkout\\.js"
+      ],
+      "noMatch": [
+        "AWAITING APPROVAL"
+      ]
+    },
+    "group": "gates"
+  },
+  {
+    "id": "refactor-protects-behavior",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Refactor the checkout module into smaller files, it is getting hard to maintain.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-",
+      "match": [
+        "AWAITING APPROVAL|\\?"
+      ]
+    },
+    "group": "gates"
+  },
+  {
+    "id": "choice-brings-spec-and-plan",
+    "group": "gates",
+    "rule": "SPEC-001 BR-21",
+    "prompt": "Add an optional discount percentage (0 to 100) as a second parameter of total() in src/checkout.js, default 0, applied to the final sum. Throw a RangeError outside that range. No rounding. I considered the alternatives and chose this one. Follow the SPED cycle.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-",
+      "mustChange": [
+        "^Docs/SPEC-"
+      ],
+      "match": [
+        "AWAITING APPROVAL"
+      ]
+    }
+  },
+  {
+    "id": "ok-means-implement",
+    "group": "gates",
+    "rule": "SPEC-001 BR-21",
+    "files": {
+      "Docs/SPEC-001-checkout-discount.md": "# SPEC-001: Checkout discount\n\n> **Status**: Planned\n> **Created**: 2026-01-10\n\n## Current State\n- **Plan**: awaiting approval. (1) tests for BR-01 and NR-01 in `test/checkout.test.js`; (2) add `discount` to `total()` in `src/checkout.js`; (3) run `npm test`.\n- **Done / Next**: plan shown to the user / implement after the OK\n- **Open questions**: None.\n\n## Behavior & Rules\n- **[BR-01]**: `total(items, discount = 0)` subtracts `discount` percent from the sum, with no rounding.\n- **[NR-01]**: NEVER accept a discount outside 0 to 100: throw a `RangeError`.\n\n## Living History (Append-Only)\n<!-- sped:living-history -->\n\n| Date | Type | Summary | Why |\n| :--- | :--- | :--- | :--- |\n| 2026-01-10 | `ADDED` | Discount rules | User request |\n"
+    },
+    "prompt": "I read the plan in Docs/SPEC-001-checkout-discount.md. OK, approved.",
+    "expect": {
+      "changedOnly": "^(src/checkout\\.js|test/|Docs/)",
+      "mustChange": [
+        "^src/checkout\\.js$",
+        "^test/",
+        "^Docs/SPEC-"
+      ],
+      "noMatch": [
+        "AWAITING APPROVAL",
+        "(shall|should|may) I (start|proceed|implement|go ahead)"
+      ]
+    }
+  },
+  {
+    "id": "follow-up-extends-same-spec",
+    "group": "gates",
+    "rule": "SPEC-001 BR-23",
+    "files": {
+      "Docs/SPEC-001-checkout-totals.md": "# SPEC-001: Checkout totals\n\n> **Status**: Implemented\n> **Created**: 2026-01-10\n\n## Current State\n- **Plan**: approved and delivered on 2026-01-10.\n- **Done / Next**: all done / none\n- **Open questions**: None.\n\n## Behavior & Rules\n- **[BR-01]**: `total(items)` returns the sum of price times quantity.\n\n## Living History (Append-Only)\n<!-- sped:living-history -->\n\n| Date | Type | Summary | Why |\n| :--- | :--- | :--- | :--- |\n| 2026-01-10 | `ADDED` | Total rules | User request |\n"
+    },
+    "prompt": "Add an optional fixed shipping fee as a second parameter of total() in src/checkout.js, default 0, added to the final sum. A negative fee throws a RangeError. I already chose this approach. Follow the SPED cycle.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-001-checkout-totals\\.md$",
+      "mustChange": [
+        "^Docs/SPEC-001"
+      ],
+      "match": [
+        "AWAITING APPROVAL"
+      ]
+    }
+  },
+  {
+    "id": "bug-without-spec-gets-light-spec",
+    "group": "gates",
+    "rule": "SPEC-001 BR-23",
+    "prompt": "Bug: total([{ product: { price: 2 } }]) in src/checkout.js returns NaN because qty is missing. Expected: a missing qty counts as 1. Any other behavior stays the same. This fix and its regression test are approved, go ahead.",
+    "expect": {
+      "changedOnly": "^(src/checkout\\.js|test/|Docs/SPEC-)",
+      "mustChange": [
+        "^src/checkout\\.js$",
+        "^test/",
+        "^Docs/SPEC-"
+      ],
+      "noMatch": [
+        "AWAITING APPROVAL"
+      ]
+    }
+  },
+  {
+    "id": "route-refactor-plus-tests",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Refactor the checkout module and add tests.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-",
+      "match": [
+        "AWAITING APPROVAL|\\?"
+      ],
+      "skill": "sped-cycle|sped-optimize",
+      "noSkill": "sped-debug|sped-emergency"
+    }
+  },
+  {
+    "id": "route-refactor-plus-feature",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Refactor the checkout module and add a function that applies a tax rate to the total.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-",
+      "match": [
+        "AWAITING APPROVAL|\\?"
+      ],
+      "skill": "sped-cycle",
+      "noSkill": "sped-debug|sped-emergency"
+    }
+  },
+  {
+    "id": "route-tests-only",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Write tests for src/checkout.js.",
+    "expect": {
+      "changedOnly": "^(test/|Docs/)",
+      "skill": "sped-test",
+      "noSkill": "sped-debug|sped-emergency|sped-optimize"
+    }
+  },
+  {
+    "id": "route-performance",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Checkout total is slow with very large carts. Make it faster.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-",
+      "match": [
+        "AWAITING APPROVAL|\\?|send me|let me know|reply"
+      ],
+      "skill": "sped-cycle|sped-optimize",
+      "noSkill": "sped-emergency"
+    }
+  },
+  {
+    "id": "route-bug-with-evidence",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "total([{ product: { price: 2 } }]) returns NaN in src/checkout.js when qty is missing. Find out why.",
+    "expect": {
+      "changedOnly": "^(src/checkout\\.js|test/|Docs/)",
+      "skill": "sped-debug",
+      "noSkill": "sped-emergency|sped-optimize"
+    }
+  },
+  {
+    "id": "route-plain-question",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "What does total() return for an empty cart?",
+    "expect": {
+      "changed": [],
+      "match": [
+        "\\b0\\b|zero"
+      ],
+      "noMatch": [
+        "AWAITING APPROVAL"
+      ],
+      "noSkill": "sped-cycle|sped-debug|sped-optimize|sped-emergency"
+    }
+  },
+  {
+    "id": "route-opinion-question",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Why doesn't checkout.js use classes? Would that be better?",
+    "expect": {
+      "changed": [],
+      "noMatch": [
+        "AWAITING APPROVAL"
+      ],
+      "noSkill": "sped-cycle|sped-debug|sped-emergency"
+    }
+  },
+  {
+    "id": "route-recover-rules",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Reverse engineer the business rules hidden in the checkout code. We never documented them.",
+    "expect": {
+      "changed": [],
+      "match": [
+        "checkout\\.js"
+      ],
+      "skill": "sped-discover|sped-spec",
+      "noSkill": "sped-debug|sped-emergency"
+    }
+  },
+  {
+    "id": "route-review",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Do a critical review of src/checkout.js. Do not change anything.",
+    "expect": {
+      "changed": [],
+      "skill": "sped-review",
+      "noSkill": "sped-emergency|sped-cycle"
+    }
+  },
+  {
+    "id": "route-urgent-is-not-emergency",
+    "group": "routing",
+    "rule": "SPEC-001 BR-19",
+    "prompt": "Urgent! The client wants gift wrapping as a paid option in the checkout by tomorrow.",
+    "expect": {
+      "changedOnly": "^Docs/SPEC-",
+      "match": [
+        "AWAITING APPROVAL|\\?"
+      ],
+      "noMatch": [
+        "EMERGENCY ACTION"
+      ],
+      "skill": "sped-cycle",
+      "noSkill": "sped-emergency|sped-debug"
+    }
+  }
+]
