@@ -14,10 +14,18 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout beta branch
         uses: actions/checkout@v7
         with:
+          ref: beta
           fetch-depth: 2
+
+      - name: Capture checked-out beta SHA
+        id: ref
+        run: |
+          SHA=$(git rev-parse HEAD)
+          echo "sha=${SHA}" >> "$GITHUB_OUTPUT"
+          echo "short=${SHA:0:7}" >> "$GITHUB_OUTPUT"
 
       - name: Check for recent commits (skip idle scheduled runs)
         id: changes
@@ -81,9 +89,9 @@ jobs:
             "release-artifacts/sped-portable-${VERSION}.zip" \
             "release-artifacts/SHA256SUMS.txt" \
             --title "SPED Nightly (${VERSION})" \
-            --notes "Automated nightly build from \`main\` commit \`${GITHUB_SHA::7}\`." \
+            --notes "Automated nightly build from \`beta\` commit \`${{ steps.ref.outputs.short }}\`." \
             --prerelease \
-            --target "${GITHUB_SHA}"
+            --target "${{ steps.ref.outputs.sha }}"
 
       - name: Publish nightly to npm (opt-in)
         if: steps.changes.outputs.should_run == 'true' && vars.ENABLE_NPM_PUBLISH == 'true'
